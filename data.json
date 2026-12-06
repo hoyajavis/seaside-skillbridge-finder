@@ -1,0 +1,1702 @@
+{
+  "canonicalTracks": [
+    {
+      "id": "Cybersecurity",
+      "desc": "SOC, threat intel, defensive/offensive cyber, cleared cyber ops"
+    },
+    {
+      "id": "Software & IT",
+      "desc": "Software dev, cloud/network admin, IT support, ServiceNow, data & AI"
+    },
+    {
+      "id": "Engineering",
+      "desc": "Aerospace, mechanical, electrical, hardware, systems, civil, RF/calibration"
+    },
+    {
+      "id": "Operations & PM",
+      "desc": "Project/program management, supply chain, logistics, manufacturing & store ops"
+    },
+    {
+      "id": "Skilled Trades",
+      "desc": "Auto/diesel/heavy equipment, aircraft A&P, marine, HVAC/electrical, data center facilities, field service"
+    },
+    {
+      "id": "Business & Finance",
+      "desc": "Finance, accounting, enterprise sales, HR, consulting, contracting, legal"
+    },
+    {
+      "id": "Aviation & Space",
+      "desc": "Pilots/flight ops, aircraft airworthiness, satellite & launch ops"
+    },
+    {
+      "id": "Public Safety & Gov",
+      "desc": "Law enforcement, emergency management, physical security, federal/municipal civil service"
+    },
+    {
+      "id": "Healthcare",
+      "desc": "EMT/paramedic, clinical operations, healthcare administration"
+    }
+  ],
+  "rankOrder": [
+    "E-1 to E-5",
+    "E-6 to E-7",
+    "E-8",
+    "E-9",
+    "WO1 to CW3",
+    "CW4 to CW5",
+    "O-1 to O-3",
+    "O-4",
+    "O-5",
+    "O-6+"
+  ],
+  "branches": {
+    "Army": {
+      "policy": "AR 600-81 eff. Apr 25, 2026; MILPER 25-116 & 26-175",
+      "leaveRule": "SkillBridge cannot start >180d out; terminal leave may follow within final 180d. >50 mi requires admin absence.",
+      "dibRule": "Designated critical DIB roles may qualify for ETP up to 180d (Jun 3, 2026 memo; verify w/ S1 & CSP Virtual Center).",
+      "inclusiveLeave": false,
+      "ranks": {
+        "E-1 to E-5": {
+          "cat": "Category I",
+          "maxDays": 120,
+          "approver": "1st Field Grade CDR w/ UCMJ (MILPER 26-175: O-5)"
+        },
+        "E-6 to E-7": {
+          "cat": "Category II",
+          "maxDays": 90,
+          "approver": "1st O-6 CDR w/ UCMJ"
+        },
+        "E-8": {
+          "cat": "Category III",
+          "maxDays": 60,
+          "approver": "1st General Officer in CoC (GCMCA)"
+        },
+        "E-9": {
+          "cat": "Category III",
+          "maxDays": 60,
+          "approver": "1st General Officer in CoC (GCMCA)"
+        },
+        "WO1 to CW3": {
+          "cat": "Category II",
+          "maxDays": 90,
+          "approver": "1st O-6 CDR w/ UCMJ"
+        },
+        "CW4 to CW5": {
+          "cat": "Category III",
+          "maxDays": 60,
+          "approver": "1st General Officer in CoC (GCMCA)"
+        },
+        "O-1 to O-3": {
+          "cat": "Category II",
+          "maxDays": 90,
+          "approver": "1st O-6 CDR w/ UCMJ"
+        },
+        "O-4": {
+          "cat": "Category III",
+          "maxDays": 60,
+          "approver": "1st General Officer in CoC (GCMCA)"
+        },
+        "O-5": {
+          "cat": "Category III",
+          "maxDays": 60,
+          "approver": "1st General Officer in CoC (GCMCA)"
+        },
+        "O-6+": {
+          "cat": "Category III",
+          "maxDays": 60,
+          "approver": "1st General Officer in CoC (GCMCA)"
+        }
+      }
+    },
+    "Navy": {
+      "policy": "NAVADMIN 064/23 & 160/22; MyNavy HR",
+      "leaveRule": "INCLUSIVE CAP: Max days count backward from EAS and INCLUDE terminal leave & separation PTDY (SkillBridge starts before leave).",
+      "dibRule": "Navy suspended rank caps up to 180d for approved DIB, CBP, and ICE programs (SECWAR memos May 2025 & Jun 2026).",
+      "inclusiveLeave": true,
+      "ranks": {
+        "E-1 to E-5": {
+          "cat": "Tier 1",
+          "maxDays": 180,
+          "approver": "CO / OIC (O-4+ w/ NJP, non-delegable)"
+        },
+        "E-6 to E-7": {
+          "cat": "Tier 2",
+          "maxDays": 120,
+          "approver": "CO / OIC (O-4+ w/ NJP, non-delegable)"
+        },
+        "E-8": {
+          "cat": "Tier 2",
+          "maxDays": 120,
+          "approver": "CO / OIC (O-4+ w/ NJP, non-delegable)"
+        },
+        "E-9": {
+          "cat": "Tier 2",
+          "maxDays": 120,
+          "approver": "CO / OIC (O-4+ w/ NJP, non-delegable)"
+        },
+        "WO1 to CW3": {
+          "cat": "Tier 3",
+          "maxDays": 120,
+          "approver": "CO / OIC (O-4+ w/ NJP, non-delegable)"
+        },
+        "CW4 to CW5": {
+          "cat": "Tier 3",
+          "maxDays": 120,
+          "approver": "CO / OIC (O-4+ w/ NJP, non-delegable)"
+        },
+        "O-1 to O-3": {
+          "cat": "Tier 3",
+          "maxDays": 120,
+          "approver": "CO / OIC (O-4+ w/ NJP, non-delegable)"
+        },
+        "O-4": {
+          "cat": "Tier 3",
+          "maxDays": 120,
+          "approver": "CO / OIC (O-4+ w/ NJP, non-delegable)"
+        },
+        "O-5": {
+          "cat": "Tier 4",
+          "maxDays": 90,
+          "approver": "CO / OIC + OPNAV N13 endorsement (no gapped billet)"
+        },
+        "O-6+": {
+          "cat": "Tier 4",
+          "maxDays": 90,
+          "approver": "CO / OIC + OPNAV N13 endorsement (no gapped billet)"
+        }
+      }
+    },
+    "Marine Corps": {
+      "policy": "MARADMIN 280/24 eff. Aug 31, 2024; NAVMC 1700.2B",
+      "leaveRule": "INCLUSIVE CAP: Combined SkillBridge PTAD + Transition PTAD + terminal leave must fit within category cap; PTAD precedes leave.",
+      "dibRule": "Qualifying DIB roles may request up to 180d under Jun 3, 2026 memo (verify USMC implementing guidance & command sign-off).",
+      "inclusiveLeave": true,
+      "ranks": {
+        "E-1 to E-5": {
+          "cat": "Category I",
+          "maxDays": 120,
+          "approver": "Commander O-5+ (Joint units: + O-6 op endorsement)"
+        },
+        "E-6 to E-7": {
+          "cat": "Category II",
+          "maxDays": 90,
+          "approver": "Commander O-5+ (Joint units: + O-6 op endorsement)"
+        },
+        "E-8": {
+          "cat": "Category III",
+          "maxDays": 90,
+          "approver": "General Officer (no gapped billet; Joint: + O-6 endorsement)"
+        },
+        "E-9": {
+          "cat": "Category III",
+          "maxDays": 90,
+          "approver": "General Officer (no gapped billet; Joint: + O-6 endorsement)"
+        },
+        "WO1 to CW3": {
+          "cat": "Category II",
+          "maxDays": 90,
+          "approver": "Commander O-5+ (Joint units: + O-6 op endorsement)"
+        },
+        "CW4 to CW5": {
+          "cat": "Category III",
+          "maxDays": 90,
+          "approver": "General Officer (no gapped billet; Joint: + O-6 endorsement)"
+        },
+        "O-1 to O-3": {
+          "cat": "Category II",
+          "maxDays": 90,
+          "approver": "Commander O-5+ (Joint units: + O-6 op endorsement)"
+        },
+        "O-4": {
+          "cat": "Category II",
+          "maxDays": 90,
+          "approver": "Commander O-5+ (Joint units: + O-6 op endorsement)"
+        },
+        "O-5": {
+          "cat": "Category III",
+          "maxDays": 90,
+          "approver": "General Officer (no gapped billet; Joint: + O-6 endorsement)"
+        },
+        "O-6+": {
+          "cat": "Category III",
+          "maxDays": 90,
+          "approver": "General Officer (no gapped billet; Joint: + O-6 endorsement)"
+        }
+      }
+    },
+    "Air Force": {
+      "policy": "AFI 36-2671 eff. Mar 31, 2026; DAFI 36-3003",
+      "leaveRule": "SkillBridge PTDY capped at 120/90/60d; SkillBridge + house-hunting PTDY + terminal leave must all fit within 180d of DOS.",
+      "dibRule": "Qualifying DIB roles may request ETP up to 180d under Jun 3, 2026 memo (confirm w/ Ed Office & commander).",
+      "inclusiveLeave": false,
+      "ranks": {
+        "E-1 to E-5": {
+          "cat": "Category 1",
+          "maxDays": 120,
+          "approver": "1st Field Grade CC on G-series orders"
+        },
+        "E-6 to E-7": {
+          "cat": "Category 2",
+          "maxDays": 90,
+          "approver": "1st O-6 CC on G-series orders"
+        },
+        "E-8": {
+          "cat": "Category 3",
+          "maxDays": 60,
+          "approver": "1st O-6 CC on G-series orders"
+        },
+        "E-9": {
+          "cat": "Category 3",
+          "maxDays": 60,
+          "approver": "1st O-6 CC on G-series orders"
+        },
+        "WO1 to CW3": {
+          "cat": "Category 2",
+          "maxDays": 90,
+          "approver": "1st O-6 CC on G-series orders"
+        },
+        "CW4 to CW5": {
+          "cat": "Category 3",
+          "maxDays": 60,
+          "approver": "1st O-6 CC on G-series orders"
+        },
+        "O-1 to O-3": {
+          "cat": "Category 1",
+          "maxDays": 120,
+          "approver": "1st Field Grade CC on G-series orders"
+        },
+        "O-4": {
+          "cat": "Category 2",
+          "maxDays": 90,
+          "approver": "1st O-6 CC on G-series orders"
+        },
+        "O-5": {
+          "cat": "Category 3",
+          "maxDays": 60,
+          "approver": "1st O-6 CC on G-series orders"
+        },
+        "O-6+": {
+          "cat": "ETP Only",
+          "maxDays": 0,
+          "approver": "Ineligible without approved Exception to Policy (ETP)"
+        }
+      }
+    },
+    "Space Force": {
+      "policy": "SPFI 36-2672 eff. Mar 31, 2026; DAFI 36-3003",
+      "leaveRule": "SkillBridge PTDY capped at 120/90d; SkillBridge + house-hunting PTDY + terminal leave must all fit within 180d of DOS.",
+      "dibRule": "Qualifying DIB roles may request ETP up to 180d under Jun 3, 2026 memo (confirm w/ Ed Office & commander).",
+      "inclusiveLeave": false,
+      "ranks": {
+        "E-1 to E-5": {
+          "cat": "Category 1",
+          "maxDays": 120,
+          "approver": "1st Field Grade CC w/ UCMJ"
+        },
+        "E-6 to E-7": {
+          "cat": "Category 2",
+          "maxDays": 120,
+          "approver": "1st O-6 CC w/ UCMJ"
+        },
+        "E-8": {
+          "cat": "Category 2",
+          "maxDays": 120,
+          "approver": "1st O-6 CC w/ UCMJ"
+        },
+        "E-9": {
+          "cat": "Category 4",
+          "maxDays": 90,
+          "approver": "1st General Officer in CoC"
+        },
+        "WO1 to CW3": {
+          "cat": "N/A (No USSF WOs)",
+          "maxDays": 0,
+          "approver": "N/A — Space Force does not currently have Warrant Officers"
+        },
+        "CW4 to CW5": {
+          "cat": "N/A (No USSF WOs)",
+          "maxDays": 0,
+          "approver": "N/A — Space Force does not currently have Warrant Officers"
+        },
+        "O-1 to O-3": {
+          "cat": "Category 3",
+          "maxDays": 120,
+          "approver": "1st O-6 CC w/ UCMJ"
+        },
+        "O-4": {
+          "cat": "Category 3",
+          "maxDays": 120,
+          "approver": "1st O-6 CC w/ UCMJ"
+        },
+        "O-5": {
+          "cat": "Category 4",
+          "maxDays": 90,
+          "approver": "1st General Officer in CoC"
+        },
+        "O-6+": {
+          "cat": "Category 4",
+          "maxDays": 90,
+          "approver": "1st General Officer in CoC"
+        }
+      }
+    },
+    "Coast Guard": {
+      "policy": "ALCOAST 202/26 Jul 2, 2026; COMDTINST 1040.7",
+      "leaveRule": "Permissive TDY via Direct Access. May expend remaining leave BEFORE SkillBridge; leave taken DURING SkillBridge reduces days 1-for-1.",
+      "dibRule": "N/A — DHS/USCG already allows up to 180d for all ranks (DoW DIB memo does not apply to DHS).",
+      "inclusiveLeave": false,
+      "ranks": {
+        "E-1 to E-5": {
+          "cat": "All Ranks",
+          "maxDays": 180,
+          "approver": "CO / OIC"
+        },
+        "E-6 to E-7": {
+          "cat": "All Ranks",
+          "maxDays": 180,
+          "approver": "CO / OIC"
+        },
+        "E-8": {
+          "cat": "All Ranks",
+          "maxDays": 180,
+          "approver": "CO / OIC"
+        },
+        "E-9": {
+          "cat": "All Ranks",
+          "maxDays": 180,
+          "approver": "CO / OIC"
+        },
+        "WO1 to CW3": {
+          "cat": "All Ranks",
+          "maxDays": 180,
+          "approver": "CO / OIC"
+        },
+        "CW4 to CW5": {
+          "cat": "All Ranks",
+          "maxDays": 180,
+          "approver": "CO / OIC"
+        },
+        "O-1 to O-3": {
+          "cat": "All Ranks",
+          "maxDays": 180,
+          "approver": "CO / OIC"
+        },
+        "O-4": {
+          "cat": "All Ranks",
+          "maxDays": 180,
+          "approver": "CO / OIC"
+        },
+        "O-5": {
+          "cat": "All Ranks",
+          "maxDays": 180,
+          "approver": "CO / OIC"
+        },
+        "O-6+": {
+          "cat": "All Ranks",
+          "maxDays": 180,
+          "approver": "CO / OIC"
+        }
+      }
+    }
+  },
+  "opportunities": [
+    {
+      "id": 1,
+      "program": "Engineering & Tactical Operations Internship",
+      "host": "MRSL Real-Time Systems Laboratory, Inc.",
+      "city": "Monterey, CA",
+      "dist": 5,
+      "mode": "On-Site",
+      "tracks": [
+        "Engineering",
+        "Software & IT",
+        "Operations & PM"
+      ],
+      "roles": "Systems Engineering, Real-Time Software, Tactical Operations / Defense R&D",
+      "minDays": 90,
+      "maxDays": 90,
+      "durationNotes": "~90d (3 months, Rolling)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "Tactical systems, C4ISR, or engineering background; clearance helpful",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Located in Ryan Ranch (Monterey); ideal for service members with tactical systems, C4ISR, or engineering backgrounds.",
+      "url": "https://careerpcs.com/skillbridge/california/presidio-of-monterey",
+      "poc": ""
+    },
+    {
+      "id": 2,
+      "program": "Municipal Government SkillBridge Internship",
+      "host": "City of Monterey",
+      "city": "Monterey, CA",
+      "dist": 5,
+      "mode": "On-Site",
+      "tracks": [
+        "Public Safety & Gov",
+        "Operations & PM",
+        "Software & IT",
+        "Business & Finance"
+      ],
+      "roles": "Public Administration, Municipal Operations, IT, Public Works, Finance",
+      "minDays": 151,
+      "maxDays": 180,
+      "durationNotes": "151–180d (Confirm active status & length)",
+      "dib": "No",
+      "prereqs": "None specified; command approval required",
+      "conversion": "Exploratory OJT",
+      "notes": "Direct transition into local municipal government; verify current active slot availability directly with City HR (0 live API listings as of Dec 2026).",
+      "url": "https://careerpcs.com/skillbridge/california/presidio-of-monterey",
+      "poc": ""
+    },
+    {
+      "id": 3,
+      "program": "Fixed-Wing Pilot & Aircraft Mechanic Internships",
+      "host": "Resilient Aviation",
+      "city": "Monterey / Salinas, CA",
+      "dist": 5,
+      "mode": "On-Site",
+      "tracks": [
+        "Aviation & Space",
+        "Skilled Trades"
+      ],
+      "roles": "Corporate Aviation (Fixed-Wing Pilot, Part 91 Aircraft Maintenance / A&P)",
+      "minDays": 112,
+      "maxDays": 175,
+      "durationNotes": "16–25 wks (112–175d, Rolling)",
+      "dib": "No",
+      "prereqs": "Pilots: 1,200+ fixed-wing hrs + eval flight; Mechanics: fixed/rotary-wing mx (no UAS)",
+      "conversion": "Cert / Licensing Track",
+      "notes": "Hands-on corporate jet ops; pilots can earn §61.55 SIC type ratings; mechanics get dedicated A&P study time.",
+      "url": "https://resilient-aviation.com/",
+      "poc": ""
+    },
+    {
+      "id": 4,
+      "program": "Financial Advisor Internship Program",
+      "host": "First Command Financial Services, Inc.",
+      "city": "Monterey, CA",
+      "dist": 5,
+      "mode": "Hybrid",
+      "tracks": [
+        "Business & Finance"
+      ],
+      "roles": "Financial Services, Wealth Management, Client Advisory",
+      "minDays": 61,
+      "maxDays": 90,
+      "durationNotes": "61–90d (Rolling)",
+      "dib": "No",
+      "prereqs": "Clean regulatory background for FINRA SIE, Series 6/63/65 & insurance licensing",
+      "conversion": "Cert / Licensing Track",
+      "notes": "~80% of advisors are veterans/milspouses; structured path to FINRA securities and state life/health licenses.",
+      "url": "https://www.firstcommand.com/careers/advisor/internship-program/",
+      "poc": ""
+    },
+    {
+      "id": 5,
+      "program": "SkillBridge EMT / Paramedic & Talent Acquisition",
+      "host": "American Medical Response (AMR) / GMR",
+      "city": "Monterey, CA",
+      "dist": 5,
+      "mode": "On-Site",
+      "tracks": [
+        "Healthcare",
+        "Operations & PM",
+        "Business & Finance"
+      ],
+      "roles": "Emergency Medical Services (EMT / Paramedic), Healthcare Ops, Recruiting",
+      "minDays": 60,
+      "maxDays": 180,
+      "durationNotes": "Up to 180d (Rolling; flexible)",
+      "dib": "No",
+      "prereqs": "EMT/Paramedic track: NREMT or military medic background (68W/HM); clean driving record",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Ideal for military medics or HR specialists; structured ambulance ops & clinical onboarding with high local hiring demand.",
+      "url": "https://careers.gmr.net/skillbridge-military-internship-pilots-paramedics-emts-mechanics-dispatchers",
+      "poc": ""
+    },
+    {
+      "id": 6,
+      "program": "DoD SkillBridge Program (Multiple Tracks)",
+      "host": "Joby Aviation",
+      "city": "Marina / Santa Cruz, CA",
+      "dist": 10,
+      "mode": "On-Site",
+      "tracks": [
+        "Aviation & Space",
+        "Engineering",
+        "Skilled Trades",
+        "Operations & PM",
+        "Software & IT",
+        "Cybersecurity"
+      ],
+      "roles": "Flight Ops, Engineering (Aero/EE/ME/SW), A&P Maint, Mfg, Supply Chain, IT/Cyber",
+      "minDays": 60,
+      "maxDays": 180,
+      "durationNotes": "Up to 180d (Rolling; tailorable)",
+      "dib": "Possible – Verify",
+      "prereqs": "Role-dependent; FAA/A&P or engineering background preferred for tech tracks",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Flagship local eVTOL aerospace employer with major flight test & manufacturing ops in Marina; strong direct-hire conversion.",
+      "url": "https://careers-jobyaviation.icims.com/jobs/4549/dod-skillbridge-program/job",
+      "poc": ""
+    },
+    {
+      "id": 7,
+      "program": "DoD SkillBridge (IT, Cyber & Logistics)",
+      "host": "Creek Technologies",
+      "city": "Marina, CA",
+      "dist": 10,
+      "mode": "Hybrid",
+      "tracks": [
+        "Cybersecurity",
+        "Software & IT",
+        "Operations & PM"
+      ],
+      "roles": "Information Technology, Cybersecurity, Logistics, Training & Defense Support",
+      "minDays": 60,
+      "maxDays": 180,
+      "durationNotes": "Up to 180d (Rolling; tailorable)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "Security clearance eligibility (Secret/TS) strongly valued for DoD/NPS contracts",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "SDVOSB supporting DoD & NPS contracts locally; Veterans First program assists with certifications and security clearances.",
+      "url": "https://www.creek-technologies.com/careers",
+      "poc": ""
+    },
+    {
+      "id": 8,
+      "program": "Assistant Store Manager / Operations Supervisor Fellowship",
+      "host": "Lowe's Companies Inc.",
+      "city": "Salinas / Gilroy / Morgan Hill, CA",
+      "dist": 15,
+      "mode": "On-Site",
+      "tracks": [
+        "Operations & PM"
+      ],
+      "roles": "Retail Store Management (ASM), Supply Chain & Store Operations Supervision",
+      "minDays": 61,
+      "maxDays": 90,
+      "durationNotes": "61–90d (12-wk / ~84d fellowship)",
+      "dib": "No",
+      "prereqs": "Command approval; leadership/operations background preferred (nationwide store matching)",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Open at local Lowe's stores (Salinas ~15 mi, Gilroy ~35 mi) with 96% reported FTE offer rate for 2024 fellows; strong NCO/officer ops track.",
+      "url": "https://talent.lowes.com/us/en/csp-dow-skillbridge",
+      "poc": "militaryrecruiting@lowes.com"
+    },
+    {
+      "id": 9,
+      "program": "Mechanic & Tire Service Technician Training",
+      "host": "East Bay Tire Company",
+      "city": "Salinas, CA",
+      "dist": 18,
+      "mode": "On-Site",
+      "tracks": [
+        "Skilled Trades"
+      ],
+      "roles": "Commercial Fleet Maintenance, Heavy Tire & Mechanical Service",
+      "minDays": 84,
+      "maxDays": 180,
+      "durationNotes": "12 wks–180d (84–180d, Rolling)",
+      "dib": "No",
+      "prereqs": "Mechanical aptitude; valid driver's license & physical lifting capability",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Family-owned commercial fleet & ag/industrial tire leader in Salinas; strong fit for motor-T, wheeled-vehicle mechanics, and logistics.",
+      "url": "https://eastbaytire.com/careers/",
+      "poc": ""
+    },
+    {
+      "id": 10,
+      "program": "Facility Condition Assessment (Hybrid) & CA Elevator Inspector",
+      "host": "Bureau Veritas",
+      "city": "Monterey Bay / Northern CA Territory",
+      "dist": 20,
+      "mode": "Hybrid",
+      "tracks": [
+        "Skilled Trades",
+        "Engineering",
+        "Operations & PM"
+      ],
+      "roles": "Facility Condition Assessment (FCA), Capital Planning, Cal/OSHA Elevator Inspection",
+      "minDays": 91,
+      "maxDays": 120,
+      "durationNotes": "91–120d (12–16 wks; quarterly cohorts)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "FCA: engineering/facilities MOS + ~50% paid travel; Elevator: 4 yrs mech/elec + 1 yr conveyance exp",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Home-based in Northern CA / Monterey Bay with DIB=True API flag; FCA targets $75k–$85k FTE roles and Elevator track leads to CA state licensure.",
+      "url": "https://www.skillbridgesearch.com/opportunity/17783",
+      "poc": "barbara.clark1@bureauveritas.com / matthew.stover@bureauveritas.com"
+    },
+    {
+      "id": 11,
+      "program": "Police Officer Trainee (CA POST Academy)",
+      "host": "Watsonville Police Department",
+      "city": "Watsonville, CA",
+      "dist": 25,
+      "mode": "On-Site",
+      "tracks": [
+        "Public Safety & Gov"
+      ],
+      "roles": "Sworn Municipal Law Enforcement (CA POST Basic Police Academy & FTO)",
+      "minDays": 121,
+      "maxDays": 150,
+      "durationNotes": "121–150d (Rolling recruitment)",
+      "dib": "No",
+      "prereqs": "Age 21+, CA DL, POST PELLET-B (44+)/NTN & WSTB, full background/poly/psych; reside <=50 mi within 6 mos",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Closest municipal sworn LE SkillBridge to Seaside (MOU exp. May 2029); hidden from map searches due to blank City field in skillbridge.mil.",
+      "url": "https://www.watsonville.gov/2596/Now-Hiring-Officers-Laterals",
+      "poc": "michael.mckinley@watsonville.gov"
+    },
+    {
+      "id": 12,
+      "program": "Project Engineer I (Heavy Civil Construction)",
+      "host": "Granite Construction (via Vets2PM)",
+      "city": "Watsonville, CA (HQ / Coastal CA)",
+      "dist": 25,
+      "mode": "On-Site",
+      "tracks": [
+        "Engineering",
+        "Operations & PM"
+      ],
+      "roles": "Heavy Civil Project Engineering, Construction Controls, Cost Estimating, Field Eng",
+      "minDays": 91,
+      "maxDays": 120,
+      "durationNotes": "91–120d (Rolling via Vets2PM)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "B.S. Civil Eng/Construction Mgmt or equiv. CE/Seabee/12-series exp preferred",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Headquartered in Watsonville (~25 mi); confirm Coastal CA/Watsonville project placement during Vets2PM intake (DIB=True; USACE/federal civil contracts).",
+      "url": "https://www.graniteconstruction.com/careers/military-granite",
+      "poc": "cathy@vets2pm.com"
+    },
+    {
+      "id": 13,
+      "program": "HY Shield Certified Technician Program",
+      "host": "Hyster-Yale / Papé Material Handling",
+      "city": "Gonzales, CA (also Fremont, CA)",
+      "dist": 28,
+      "mode": "On-Site",
+      "tracks": [
+        "Skilled Trades"
+      ],
+      "roles": "Field Service Technician, Material Handling / Forklift, Diesel & Hydraulics Repair",
+      "minDays": 91,
+      "maxDays": 120,
+      "durationNotes": "91–120d (Rolling dealer OJT)",
+      "dib": "Possible – Verify",
+      "prereqs": "Clean driving record; mechanical/electrical/hydraulic, diesel, or aviation mx MOS",
+      "conversion": "Cert / Licensing Track",
+      "notes": "Local Salinas Valley dealer placement with Papé Material Handling (DIB=True in API); directly translates military vehicle/aviation tech skills.",
+      "url": "https://hyster-yalecareers.com/dealernetwork-military",
+      "poc": "militarycareers@hyster-yale.com"
+    },
+    {
+      "id": 14,
+      "program": "Maritime Boat Maintenance & Repair",
+      "host": "Pacific Yachting & Sailing (Pacific Sail)",
+      "city": "Santa Cruz, CA (Harbor)",
+      "dist": 32,
+      "mode": "On-Site",
+      "tracks": [
+        "Skilled Trades"
+      ],
+      "roles": "Marine Vessel Maintenance, Hull/Rigging, Marine Mechanical & Electrical Systems",
+      "minDays": 151,
+      "maxDays": 180,
+      "durationNotes": "151–180d (Rolling)",
+      "dib": "Possible – Verify",
+      "prereqs": "Open to all branches; marine mechanical/electrical tool aptitude",
+      "conversion": "Exploratory OJT",
+      "notes": "Hands-on marine maintenance OJT at Santa Cruz Harbor (flagged DIB=True in API; commercial marina); strong fit for Navy/USCG engineering rates.",
+      "url": "https://www.skillbridgesearch.com/opportunity/16711",
+      "poc": "taylormanning92@gmail.com"
+    },
+    {
+      "id": 15,
+      "program": "Ice Cream Production & Food Manufacturing Ops",
+      "host": "Mariannes Ice Cream, LLC",
+      "city": "Santa Cruz, CA",
+      "dist": 33,
+      "mode": "On-Site",
+      "tracks": [
+        "Operations & PM",
+        "Skilled Trades"
+      ],
+      "roles": "Food Manufacturing Operations, Production Equipment, QA & Food Safety, Inventory",
+      "minDays": 151,
+      "maxDays": 180,
+      "durationNotes": "151–180d (26-wk supervised framework)",
+      "dib": "No",
+      "prereqs": "Lift up to 50 lbs; stand extended periods in cold production facility",
+      "conversion": "Exploratory OJT",
+      "notes": "Local regulated food-manufacturing OJT in Santa Cruz (hidden from radius maps due to blank City field in skillbridge.mil).",
+      "url": "https://www.skillbridgesearch.com/opportunity/16673",
+      "poc": "tm@mariannesicecream.com"
+    },
+    {
+      "id": 16,
+      "program": "Branch Ops & Heavy Equipment Technician Internship",
+      "host": "EquipmentShare.com",
+      "city": "Hollister, CA",
+      "dist": 35,
+      "mode": "On-Site",
+      "tracks": [
+        "Skilled Trades",
+        "Operations & PM"
+      ],
+      "roles": "Heavy Equipment Shop/Field Tech, Telematics, Parts, Service & Branch Management",
+      "minDays": 90,
+      "maxDays": 180,
+      "durationNotes": "Avg ~90d rotational (DB Under Review)",
+      "dib": "No",
+      "prereqs": "Open to all MOCs; electrical/hydraulic schematic skills preferred for tech tracks",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Multi-track rotational branch internship in Hollister (~35 mi) spanning yard ops, maintenance, parts, and service/branch management.",
+      "url": "https://www.equipmentshare.com/careers/hiring-veterans",
+      "poc": "zach.kolb@equipmentshare.com"
+    },
+    {
+      "id": 17,
+      "program": "Commercial Construction Management Internship",
+      "host": "Gilbane Building Company",
+      "city": "San Jose, CA",
+      "dist": 60,
+      "mode": "On-Site",
+      "tracks": [
+        "Operations & PM",
+        "Engineering"
+      ],
+      "roles": "Commercial Construction Management, Project Engineering, Quality/Safety, Supervision",
+      "minDays": 60,
+      "maxDays": 180,
+      "durationNotes": "Up to 180d (DB Under Review; tailored)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "Open to all MOCs; engineering, trades, safety, or PM background helpful",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Major national commercial general contractor in San Jose (MOU exp. Aug 2028; DIB=True in API); strong entry ramp into Silicon Valley commercial building.",
+      "url": "https://www.gilbaneco.com/careers/",
+      "poc": "skillbridge@gilbaneco.com"
+    },
+    {
+      "id": 18,
+      "program": "eBay Honor Role Apprenticeship Program (SW / Cyber / PM)",
+      "host": "eBay Inc.",
+      "city": "San Jose, CA",
+      "dist": 60,
+      "mode": "Hybrid",
+      "tracks": [
+        "Software & IT",
+        "Cybersecurity",
+        "Operations & PM",
+        "Business & Finance"
+      ],
+      "roles": "Software Eng (Java/Python/C++), Cyber Red Team/SOC, Agile Product Mgmt, FP&A",
+      "minDays": 90,
+      "maxDays": 180,
+      "durationNotes": "90–180d (Live req R0052824)",
+      "dib": "No",
+      "prereqs": "Not entry-level; requires CS/SW, cyber red-team/SOC, or Agile PM readiness",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "High-compensation San Jose hybrid direct-hire track (live posting lists $121.6k–$162.3k conversion pay range).",
+      "url": "https://jobs.ebayinc.com/us/en/job/EBAEBAUSR0052824EXTERNALENUS/DoD-SkillBridge-Honor-Role",
+      "poc": "skillbridge@ebay.com"
+    },
+    {
+      "id": 19,
+      "program": "Military in Sales and Leadership (MISL) Fellowship",
+      "host": "Cisco Systems Inc.",
+      "city": "San Jose, CA HQ / Hybrid Nationwide",
+      "dist": 60,
+      "mode": "Hybrid",
+      "tracks": [
+        "Software & IT",
+        "Engineering",
+        "Business & Finance"
+      ],
+      "roles": "Systems Engineer, Solutions Architect, Enterprise Tech Sales / Account Mgmt",
+      "minDays": 91,
+      "maxDays": 180,
+      "durationNotes": "91–120 / 121–150 / 151–180d (Min 90d)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "Min 90d SkillBridge; Engineering track strictly requires CCNA or equiv. networking exp",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Flagship fellowship from San Jose-HQ Cisco (MOU exp. Jul 2027; DIB=True in API) combining formal training and OJT for direct conversion.",
+      "url": "https://careers.cisco.com/global/en",
+      "poc": "misl-information@cisco.com"
+    },
+    {
+      "id": 20,
+      "program": "NetApp Military Fellow (Req 136537)",
+      "host": "NetApp, Inc.",
+      "city": "San Jose, CA HQ / Remote-Eligible",
+      "dist": 60,
+      "mode": "Remote-Eligible",
+      "tracks": [
+        "Software & IT",
+        "Engineering",
+        "Operations & PM",
+        "Business & Finance"
+      ],
+      "roles": "Software Eng, Solutions Eng, Technical Support, Professional Services, PM, Sales",
+      "minDays": 90,
+      "maxDays": 180,
+      "durationNotes": "Up to 180d (DB Under Review; CA/Remote)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "Command pre-approval and individual training plan required before acceptance",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "San Jose-headquartered enterprise cloud/storage vendor (DIB=True in API) with live Military Fellow req and active NetVets ERG.",
+      "url": "https://career4.successfactors.com/sfcareer/jobreqcareerpvt?jobId=136537&company=netappinc&st=B79EDAFA40C04541F4B5A88DD1FA4C34B4A16331",
+      "poc": "ng-skillbridge-request@netapp.com"
+    },
+    {
+      "id": 21,
+      "program": "High Value Freight & Logistics Security",
+      "host": "Solutions Group International",
+      "city": "San Jose / Santa Clara / Sunnyvale, CA",
+      "dist": 60,
+      "mode": "On-Site",
+      "tracks": [
+        "Public Safety & Gov",
+        "Operations & PM"
+      ],
+      "roles": "High-Value Freight Escort, Supply Chain Asset Protection, Logistics Security",
+      "minDays": 31,
+      "maxDays": 60,
+      "durationNotes": "31–60d (Rolling)",
+      "dib": "No",
+      "prereqs": "Open to all MOCs; security escort screening/licensing required",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Short 31–60 day on-ramp ideal for senior NCOs/officers on 60-day rank caps or MP/logistics veterans entering Bay Area asset protection.",
+      "url": "https://www.solutionsgroupinternational.com/",
+      "poc": "jalam@solutionsgroupinternational.com"
+    },
+    {
+      "id": 22,
+      "program": "Transition to General Aviation Maintenance (FAA A&P)",
+      "host": "Aerodynamic Aviation",
+      "city": "San Jose, CA (Reid-Hillview KRHV)",
+      "dist": 61,
+      "mode": "On-Site",
+      "tracks": [
+        "Aviation & Space",
+        "Skilled Trades"
+      ],
+      "roles": "General Aviation A&P Maintenance, Aircraft Inspections, Fleet Airworthiness",
+      "minDays": 151,
+      "maxDays": 180,
+      "durationNotes": "151–180d (On-Site KRHV)",
+      "dib": "Possible – Verify",
+      "prereqs": "Military aircraft maintenance background; U.S. work authorization",
+      "conversion": "Cert / Licensing Track",
+      "notes": "Converts military aircraft mx experience into civilian general aviation hours toward FAA A&P certification (flagged DIB=True in API; commercial ops).",
+      "url": "https://aerodynamicaviation.com/careers",
+      "poc": "office@aerodynamicaviation.biz"
+    },
+    {
+      "id": 23,
+      "program": "Apple SkillBridge Fellowship Program",
+      "host": "Apple Inc.",
+      "city": "Cupertino, CA",
+      "dist": 62,
+      "mode": "On-Site",
+      "tracks": [
+        "Software & IT",
+        "Engineering",
+        "Operations & PM"
+      ],
+      "roles": "Software Eng/QA, Hardware Systems Eng, Mfg/Supply Chain Ops, Data Science",
+      "minDays": 120,
+      "maxDays": 180,
+      "durationNotes": "Min 4 mos / 120–180d (Req 200673411-3401)",
+      "dib": "Possible – Verify",
+      "prereqs": "Min 4 months available w/ command approval; full-time on-site Cupertino; technical/degree alignment",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Rare direct-entry fellowship at Apple HQ (MOU exp. Jun 2027; flagged DIB=True in API); ideal for technical officers and senior NCOs.",
+      "url": "https://jobs.apple.com/en-us/details/200673411-3401/apple-skillbridge-fellowship-program",
+      "poc": "skill_bridge@apple.com"
+    },
+    {
+      "id": 24,
+      "program": "Data Center Operations Technician Internship",
+      "host": "CoreSite (American Tower)",
+      "city": "Santa Clara, CA",
+      "dist": 62,
+      "mode": "On-Site",
+      "tracks": [
+        "Skilled Trades",
+        "Operations & PM"
+      ],
+      "roles": "Data Center Ops, Critical Electrical/HVAC/Chillers/UPS/BMS, Structured Cabling",
+      "minDays": 151,
+      "maxDays": 180,
+      "durationNotes": "151–180d (On-Site Santa Clara)",
+      "dib": "Possible – Verify",
+      "prereqs": "2–5 yrs commercial/industrial electrical, HVAC, generator/UPS, or IT cabling exp; background/drug screen",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "26.7% veterans in CoreSite Data Center Ops (MOU exp. Jul 2028; flagged DIB=True in API); premier path for Navy Nukes, CE, and power-gen techs.",
+      "url": "https://www.coresite.com/about/careers",
+      "poc": "Sean.gourley@coresite.com"
+    },
+    {
+      "id": 25,
+      "program": "SkillBridge Military Transition Program",
+      "host": "QTS Data Centers",
+      "city": "Santa Clara, CA",
+      "dist": 62,
+      "mode": "On-Site",
+      "tracks": [
+        "Skilled Trades",
+        "Engineering",
+        "Software & IT",
+        "Operations & PM"
+      ],
+      "roles": "Critical Facilities / Environment Tech, DCIM Engineering, IT Services, PM",
+      "minDays": 60,
+      "maxDays": 180,
+      "durationNotes": "Up to 180d (Live req R2026-2456-1)",
+      "dib": "No",
+      "prereqs": "Active-duty SkillBridge approval; skills matched to track during placement",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Over 20% of QTS U.S. staff are veterans (MOU exp. Mar 2027); active Santa Clara hyperscale data center placement across ops, IT, and PM.",
+      "url": "https://qtsdatacenters.wd5.myworkdayjobs.com/QTS/job/US-VA-Ashburn-1-DC1/Skillbridge-Internship-Program--Military-Transition-Program-_R2026-2456-1",
+      "poc": "skillbridge@qtsdatacenters.com"
+    },
+    {
+      "id": 26,
+      "program": "Calibration / Repair Engineer Internship (RF/TMDE)",
+      "host": "Keysight Technologies Inc.",
+      "city": "Santa Clara, CA",
+      "dist": 63,
+      "mode": "On-Site",
+      "tracks": [
+        "Engineering",
+        "Skilled Trades"
+      ],
+      "roles": "DC–110 GHz RF/Microwave TMDE Calibration & Repair, Metrology, Field Service",
+      "minDays": 60,
+      "maxDays": 180,
+      "durationNotes": "Up to 180d (DB Under Review; confirm POC)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "All MOCs eligible; electronics, avionics, RF/EW, or PMEL/TMDE background strongly aligned",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Key defense/aerospace RF & EW test-equipment supplier (DIB=True in API) with dedicated Santa Clara calibration/repair listing.",
+      "url": "https://jobs.keysight.com/external",
+      "poc": "SkillBridgeProgram@keysight.com"
+    },
+    {
+      "id": 27,
+      "program": "SkillBridge Calibration Technician Internship",
+      "host": "SIMCO Electronics",
+      "city": "Santa Clara, CA (HQ & Bay Area Lab)",
+      "dist": 63,
+      "mode": "On-Site",
+      "tracks": [
+        "Engineering",
+        "Skilled Trades"
+      ],
+      "roles": "Precision ISO 17025 Calibration & Metrology (RF/Microwave, Electronics, Optical)",
+      "minDays": 30,
+      "maxDays": 180,
+      "durationNotes": "1–30d in DB (Up to 180d on site — verify)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "Hands-on electronics, TMDE calibration, or aviation maintenance background preferred",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Santa Clara HQ lab (MOU exp. Dec 2027; DIB=True in API) serving aerospace/defense customers; accessible metrology bridge even for short windows.",
+      "url": "https://www.simco.com/careers/",
+      "poc": "imahni.burks@simco.com"
+    },
+    {
+      "id": 28,
+      "program": "Wafer Equipment Maintenance Tech & Supply Chain PM",
+      "host": "Western Digital Technologies, Inc.",
+      "city": "San Jose, CA",
+      "dist": 65,
+      "mode": "Hybrid",
+      "tracks": [
+        "Engineering",
+        "Skilled Trades",
+        "Operations & PM"
+      ],
+      "roles": "Semiconductor Manufacturing, Equipment Maintenance, Supply Chain Program Mgmt",
+      "minDays": 31,
+      "maxDays": 120,
+      "durationNotes": "91–120d Tech / 31–60d PM (Rolling)",
+      "dib": "Possible – Verify",
+      "prereqs": "Tech track: mechanical/electrical aptitude + 12-hr alternating shifts; PM track: remote/hybrid",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Great for Navy Nukes & aviation electronics/mechanical techs; Supply Chain PM track is primarily remote with ~20% travel.",
+      "url": "https://www.skillbridgesearch.com/opportunity/22298",
+      "poc": ""
+    },
+    {
+      "id": 29,
+      "program": "Critical Facilities Engineer Trainee (JR-158307)",
+      "host": "Equinix",
+      "city": "San Jose, CA",
+      "dist": 65,
+      "mode": "Hybrid",
+      "tracks": [
+        "Skilled Trades",
+        "Operations & PM"
+      ],
+      "roles": "Data Center Operations, Critical Facilities (HVAC, Electrical, UPS, Fiber)",
+      "minDays": 90,
+      "maxDays": 180,
+      "durationNotes": "Up to 180d (Cohort/Rolling; typ. 90–180d)",
+      "dib": "No",
+      "prereqs": "Electronics, electrician, HVAC, or mechanical trade background; lift 50 lbs",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Premier pathway for military electricians, HVAC, generators, and electronics techs into high-paying Silicon Valley data centers.",
+      "url": "https://careers.equinix.com/jobs/skillbridge-critical-facilities-engineer-trainee-military-transition-program-san-jose-california-united-states",
+      "poc": ""
+    },
+    {
+      "id": 30,
+      "program": "DoW SkillBridge Police Recruit Internship",
+      "host": "San Jose Police Department (SJPD)",
+      "city": "San Jose, CA",
+      "dist": 65,
+      "mode": "On-Site",
+      "tracks": [
+        "Public Safety & Gov"
+      ],
+      "roles": "Law Enforcement, Investigations, Crime Scene, Public Safety",
+      "minDays": 121,
+      "maxDays": 150,
+      "durationNotes": "121–150d (Rolling)",
+      "dib": "No",
+      "prereqs": "Must pass SJPD SkillBridge screening/background check + command authorization",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Structured OJT rotations across specialized units (Crime Scene, Investigations, Admin) with dedicated mentor; strong MP/SF transition.",
+      "url": "https://sjpdyou.com/skillbridge/",
+      "poc": "sjpdrecruiting@sanjoseca.gov / (408) 277-4951"
+    },
+    {
+      "id": 31,
+      "program": "Lockheed Martin Heroes Military Fellowship",
+      "host": "Lockheed Martin",
+      "city": "Sunnyvale / Santa Cruz, CA & Remote",
+      "dist": 65,
+      "mode": "Hybrid",
+      "tracks": [
+        "Aviation & Space",
+        "Engineering",
+        "Cybersecurity",
+        "Operations & PM"
+      ],
+      "roles": "Space/Satellite Systems Eng, Integration & Test, Cyber, PM, Supply Chain",
+      "minDays": 151,
+      "maxDays": 180,
+      "durationNotes": "151–180d DB (Matches live requisitions)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "Sunnyvale Space / Santa Cruz defense roles commonly require Secret or TS/SCI clearance",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Tier-1 DIB prime with major Sunnyvale Space campus & Santa Cruz facility; attend monthly LM Heroes virtual event (4th Wed) to match live reqs.",
+      "url": "https://www.lockheedmartin.com/en-us/careers/candidates/military-veterans/heroes.html",
+      "poc": "lmheroes.gr-eo@lmco.com"
+    },
+    {
+      "id": 32,
+      "program": "Northrop Grumman Military Internship Program",
+      "host": "Northrop Grumman",
+      "city": "Sunnyvale / San Jose, CA",
+      "dist": 65,
+      "mode": "On-Site",
+      "tracks": [
+        "Aviation & Space",
+        "Engineering",
+        "Cybersecurity",
+        "Operations & PM"
+      ],
+      "roles": "Systems & Marine/Propulsion Eng, Mfg & Test, PM, Cybersecurity, Supply Chain",
+      "minDays": 60,
+      "maxDays": 180,
+      "durationNotes": "Up to 180d (All NGC locations; 95% offer rate)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "Within 12 mos of sep, TAP & ethics brief complete; clearance varies by requisition",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Tier-1 DIB prime reporting 95% FTE offer rate since 2020 (MOU exp. Dec 2028); covers Sunnyvale/San Jose sites—mark \"SkillBridge Eligible\" on resume.",
+      "url": "https://www.northropgrumman.com/careers/skillbridge",
+      "poc": "SkillBridge@ngc.com"
+    },
+    {
+      "id": 33,
+      "program": "Google SkillBridge Military Fellowship",
+      "host": "Google LLC (via Hiring Our Heroes)",
+      "city": "Mountain View, CA (Team-Dependent Hybrid)",
+      "dist": 68,
+      "mode": "Hybrid",
+      "tracks": [
+        "Operations & PM",
+        "Business & Finance",
+        "Software & IT"
+      ],
+      "roles": "Program/Project Mgmt, Global Business/Marketing Ops, Product/Tech Solutions, Cloud",
+      "minDays": 61,
+      "maxDays": 90,
+      "durationNotes": "61–90d (12-wk HoH cohorts: Jan, May, Sep)",
+      "dib": "No",
+      "prereqs": "Must apply first through Hiring Our Heroes CFP portal; qualifications match live host FTE req",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Structured 12-week Silicon Valley fellowship fitting 90-day rank caps cleanly; pairs directly with FTE-backed Google host teams.",
+      "url": "https://www.google.com/about/careers/applications/buildyourfuture/programs/skillbridge",
+      "poc": "Rebeccawaters@google.com"
+    },
+    {
+      "id": 34,
+      "program": "Elastic SkillBridge Program (Federal Cyber & Data Eng)",
+      "host": "Elastic (ElasticSearch, Inc.)",
+      "city": "Mountain View, CA",
+      "dist": 68,
+      "mode": "On-Site",
+      "tracks": [
+        "Cybersecurity",
+        "Software & IT",
+        "Business & Finance"
+      ],
+      "roles": "Elastic Security / SOC, Search & Observability Eng (Kafka/SQL), Solutions Eng, Fed Sales",
+      "minDays": 90,
+      "maxDays": 180,
+      "durationNotes": "Up to 180d (DB Under Review; 1-on-1 mentor)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "Cybersecurity, SIEM/logging, big data, or technical instruction background strongly preferred",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Mountain View cyber/observability software leader (DIB=True in API) embedding fellows with veterans on Elastic's Federal/DoD team.",
+      "url": "https://www.elastic.co/careers",
+      "poc": "skillbridge@elastic.co"
+    },
+    {
+      "id": 35,
+      "program": "Aircraft Maintenance Technician Internship (FAA A&P)",
+      "host": "Reliable Robotics Corporation",
+      "city": "Mountain View, CA",
+      "dist": 69,
+      "mode": "On-Site",
+      "tracks": [
+        "Aviation & Space",
+        "Skilled Trades",
+        "Engineering"
+      ],
+      "roles": "Aircraft Maintenance Tech (AMT), Avionics/Electrical, LRU Fabrication, Autonomy Integration",
+      "minDays": 121,
+      "maxDays": 150,
+      "durationNotes": "121–150d (40 hrs/wk on-site)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "No prerequisite cert/clearance listed; military aviation mx / avionics experience ideal",
+      "conversion": "Cert / Licensing Track",
+      "notes": "Silicon Valley autonomous-flight leader (DIB=True in API) sponsoring FAA A&P licensure within 30 mos via OJT credit and testing.",
+      "url": "https://reliable.co/careers",
+      "poc": "skillbridge@reliable.co"
+    },
+    {
+      "id": 36,
+      "program": "NASA Service Member Fellowships (SkillBridge)",
+      "host": "NASA (Ames Research Center / Remote)",
+      "city": "Mountain View, CA (Ames) & Remote",
+      "dist": 69,
+      "mode": "Remote-Eligible",
+      "tracks": [
+        "Aviation & Space",
+        "Engineering",
+        "Software & IT",
+        "Cybersecurity",
+        "Operations & PM",
+        "Business & Finance"
+      ],
+      "roles": "Engineering, Aviation/Aeronautics, IT & Cyber, Safety, PM, Procurement",
+      "minDays": 90,
+      "maxDays": 180,
+      "durationNotes": "91–120d DB / 90–180d official rolling pool",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "All ranks/MOCs eligible; U.S. citizenship/suitability; no automatic civil-service conversion",
+      "conversion": "Exploratory OJT",
+      "notes": "CA-eligible federal aerospace fellowship aligned to NASA Ames (Moffett Field) & remote centers (DIB=True in API); apply early via ADAPT portal.",
+      "url": "https://www.nasa.gov/careers/servicememberfellowships/",
+      "poc": "agency-servicememberfellowships@mail.nasa.gov"
+    },
+    {
+      "id": 37,
+      "program": "ASRC Federal SkillBridge (NASA Ames / Cyber / PM)",
+      "host": "ASRC Federal Holding Company",
+      "city": "Mountain View, CA (NASA Ames)",
+      "dist": 69,
+      "mode": "Hybrid",
+      "tracks": [
+        "Operations & PM",
+        "Cybersecurity",
+        "Software & IT",
+        "Public Safety & Gov"
+      ],
+      "roles": "Federal Travel & Program Ops (NASA Ames), Cybersecurity, PM, Software Eng, Logistics",
+      "minDays": 31,
+      "maxDays": 60,
+      "durationNotes": "31–60d MV role (Up to 180d corp portal)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "None for travel SME slot; clearance required for classified defense/space IT tracks",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Defense/space contractor explicitly listing Mountain View / NASA Ames (DIB=True in API); 31–60d track fits even the strictest 60-day senior caps.",
+      "url": "https://www.asrcfederal.com/skillbridge/",
+      "poc": "sbroste@asrcfederal.com"
+    },
+    {
+      "id": 38,
+      "program": "Military Auto Tech Academy (ASE Cert Pathway)",
+      "host": "CarMax Enterprise Services LLC",
+      "city": "Fremont / Pleasanton, CA",
+      "dist": 72,
+      "mode": "On-Site",
+      "tracks": [
+        "Skilled Trades"
+      ],
+      "roles": "Automotive Service Technician, Mechanical Associate, ASE Certifications",
+      "minDays": 61,
+      "maxDays": 90,
+      "durationNotes": "61–90d (Rolling cohorts)",
+      "dib": "Possible – Verify",
+      "prereqs": "Open to all MOCs; no hard prerequisites listed in SkillBridge DB",
+      "conversion": "Cert / Licensing Track",
+      "notes": "Verified Bay Area automotive technician SkillBridge (flagged DIB=True in API; commercial auto) providing an ASE certification ramp in 61–90 days.",
+      "url": "https://careers.carmax.com/military",
+      "poc": "keith_fox@carmax.com"
+    },
+    {
+      "id": 39,
+      "program": "LeoLabs Federal – Launch & Orbit Support Analyst",
+      "host": "LeoLabs, Inc.",
+      "city": "Menlo Park, CA",
+      "dist": 74,
+      "mode": "Hybrid",
+      "tracks": [
+        "Aviation & Space",
+        "Engineering"
+      ],
+      "roles": "Launch & Orbit Support (LEOP/OD), Space Domain Awareness, Radar/RF & Hardware Eng",
+      "minDays": 151,
+      "maxDays": 180,
+      "durationNotes": "151–180d (Hybrid Menlo Park)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "All MOCs eligible; space ops, satellite tracking, radar/RF, or defense C2 preferred",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "LEO orbital radar/intelligence leader (DIB=True in API) with 41 active Menlo Park roles; premier fit for Space Force & Navy/AF ISR/space personnel.",
+      "url": "https://leolabs.space/careers/",
+      "poc": "cnicholson@leolabs.space"
+    },
+    {
+      "id": 40,
+      "program": "DOL Registered Apprenticeship (CDL / E&I / Field Tech)",
+      "host": "Clean Harbors",
+      "city": "Newark, CA",
+      "dist": 74,
+      "mode": "On-Site",
+      "tracks": [
+        "Skilled Trades",
+        "Operations & PM"
+      ],
+      "roles": "Heavy Equipment / CDL Driver, Electrical & Instrumentation, Field Service, Hazmat Ops",
+      "minDays": 60,
+      "maxDays": 180,
+      "durationNotes": "Up to 180d (DB Under Review; DOL Apprent.)",
+      "dib": "No",
+      "prereqs": "Open to all MOCs (hazmat, logistics, E&I, or maintenance helpful); Oracle portal apply",
+      "conversion": "Cert / Licensing Track",
+      "notes": "Combines SkillBridge with a DOL-registered industrial apprenticeship in Newark for environmental energy services and industrial maintenance.",
+      "url": "https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH-US/pages/2011",
+      "poc": "TalentPartnerships@cleanharbors.com"
+    },
+    {
+      "id": 41,
+      "program": "Director of Operations / Federal Product Fellowship",
+      "host": "Muon Space, Inc.",
+      "city": "Mountain View / Silicon Valley, CA",
+      "dist": 75,
+      "mode": "Hybrid",
+      "tracks": [
+        "Aviation & Space",
+        "Engineering",
+        "Operations & PM"
+      ],
+      "roles": "Aerospace Operations, Satellite Systems, Federal Product & Program Mgmt",
+      "minDays": 30,
+      "maxDays": 180,
+      "durationNotes": "30–180d (Rolling; flexible)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "Ops, space systems, or federal product/acquisition leadership; clearance a plus",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Fast-growing LEO satellite builder; ideal for officers/senior NCOs with space, ops, or defense acquisition backgrounds.",
+      "url": "https://careerpcs.com/skillbridge/california/presidio-of-monterey",
+      "poc": ""
+    },
+    {
+      "id": 42,
+      "program": "Emergency Management Coordinator (+ Legal, VSO, HR)",
+      "host": "County of San Mateo, CA",
+      "city": "Redwood City / San Carlos, CA",
+      "dist": 76,
+      "mode": "Hybrid",
+      "tracks": [
+        "Public Safety & Gov",
+        "Business & Finance"
+      ],
+      "roles": "Emergency Management / EOC Readiness, Legal Support, Veteran Services (VSO), HR",
+      "minDays": 60,
+      "maxDays": 180,
+      "durationNotes": "Up to 180d (DB Under Review; 5 tracks)",
+      "dib": "No",
+      "prereqs": "Ops, logistics, emergency services, intel, or admin MOCs; merit civil service process for hire",
+      "conversion": "Exploratory OJT",
+      "notes": "One of the only Bay Area counties with 5 active SkillBridge tracks (MOU exp. Jul 2028); VSO & HR tracks offer Hybrid flexibility.",
+      "url": "https://jobs.smcgov.org/",
+      "poc": "HR_MilVetPrograms@smcgov.org"
+    },
+    {
+      "id": 43,
+      "program": "Field Service Technician – Building Automation",
+      "host": "Honeywell International Inc.",
+      "city": "San Mateo, CA",
+      "dist": 82,
+      "mode": "Hybrid",
+      "tracks": [
+        "Skilled Trades",
+        "Engineering"
+      ],
+      "roles": "Building Automation Controls, Commercial HVAC, Fire Alarm & Security Systems",
+      "minDays": 61,
+      "maxDays": 90,
+      "durationNotes": "61–90d (Hybrid San Mateo)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "Electrical, HVAC controls, electronics, or facilities maintenance background",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Compact 61–90 day hybrid technician pipeline (DIB=True in API) suited for electronics/HVAC techs comfortable with Peninsula territory.",
+      "url": "https://www.honeywell.com/us/en",
+      "poc": "Via skillbridge.mil (Honeywell)"
+    },
+    {
+      "id": 44,
+      "program": "LLNL Job Training Program (Classified IT & Lab Tracks)",
+      "host": "Lawrence Livermore National Laboratory (DOE)",
+      "city": "Livermore, CA",
+      "dist": 88,
+      "mode": "On-Site",
+      "tracks": [
+        "Software & IT",
+        "Cybersecurity",
+        "Engineering",
+        "Public Safety & Gov",
+        "Operations & PM"
+      ],
+      "roles": "Classified IT Service Desk (ServiceNow), Cyber, Engineering, Protective Service, Ops",
+      "minDays": 61,
+      "maxDays": 90,
+      "durationNotes": "61–90d (All MOCs; multiple lab tracks)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "U.S. citizenship; active DoD Secret/TS or DOE clearance eligibility strongly advantageous",
+      "conversion": "Exploratory OJT",
+      "notes": "DOE/NNSA national security lab (MOU exp. Apr 2028; DIB=True in API); fits 90-day caps and strongly recruits cleared transitioning veterans.",
+      "url": "https://veterans.llnl.gov/",
+      "poc": "stephenson11@llnl.gov"
+    },
+    {
+      "id": 45,
+      "program": "Wind Technician Job Training Program (Altamont Pass)",
+      "host": "NextEra Energy",
+      "city": "Livermore, CA",
+      "dist": 88,
+      "mode": "On-Site",
+      "tracks": [
+        "Skilled Trades"
+      ],
+      "roles": "Wind Turbine Field Tech, High-Voltage Electrical & Hydraulic Maintenance, Renewables",
+      "minDays": 91,
+      "maxDays": 120,
+      "durationNotes": "91–120d (On-Site Altamont Pass)",
+      "dib": "No",
+      "prereqs": "Mechanical/electrical/hydraulic diagnostic aptitude; comfort working at turbine heights",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Utility-scale renewable energy technician pipeline at Altamont Pass (outer edge of commute range); ideal for aviation/marine/power-gen techs.",
+      "url": "https://www.nexteraenergy.com",
+      "poc": "geoffrey.marberry@nexteraenergy.com"
+    },
+    {
+      "id": 46,
+      "program": "Corporate Fellowship Program (CFP) & Skills-Based Fellowships",
+      "host": "Hiring Our Heroes (U.S. Chamber Foundation)",
+      "city": "Remote from Seaside, CA (CA Host Matching)",
+      "dist": 0,
+      "mode": "Remote-Eligible",
+      "tracks": [
+        "Operations & PM",
+        "Business & Finance",
+        "Software & IT",
+        "Engineering"
+      ],
+      "roles": "Project/Program Mgmt, Business & Finance Ops, Tech/Eng, Sales, Skills-Based Ops",
+      "minDays": 60,
+      "maxDays": 120,
+      "durationNotes": "12 wks (~84d; 2027: Jan/May/Aug; cap-flexible)",
+      "dib": "Possible – Verify",
+      "prereqs": "CFP requires Associate+ degree & leadership exp; Skills-Based has no degree req",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "No standalone Silicon Valley hub in 2026–27, so apply Remote/CA host-matching; explicitly accommodates 60/90/120d branch rank caps (MOU exp. Jun 2027).",
+      "url": "https://www.hiringourheroes.org/career-services/fellowships/internships/cfp/",
+      "poc": "Via HOH Fellowship Portal"
+    },
+    {
+      "id": 47,
+      "program": "MSSA (Cloud/Cyber), MCTA (Cleared TS/SCI) & MDP (Datacenter)",
+      "host": "Microsoft Corporation",
+      "city": "Remote from Seaside, CA",
+      "dist": 0,
+      "mode": "Remote-Eligible",
+      "tracks": [
+        "Cybersecurity",
+        "Software & IT",
+        "Skilled Trades"
+      ],
+      "roles": "Cybersecurity Ops, Cloud App Dev, Server/Cloud Admin, Cleared CSA, Datacenter Tech",
+      "minDays": 61,
+      "maxDays": 120,
+      "durationNotes": "MCTA/MDP: 61–90d; MSSA: 17 wks (91–120d)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "MCTA requires active TS/SCI; CSO recommends 1+ yr IT exp; Microsoft-funded (no GI Bill)",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Premier zero-cost remote tech academy (DIB=True in API; MOU exp. Apr 2027); graduates interview with Microsoft and 1,100+ hiring partners (90% tech placement).",
+      "url": "https://military.microsoft.com/your-path-to-tech/",
+      "poc": "mssaops@microsoft.com / mdp@microsoft.com"
+    },
+    {
+      "id": 48,
+      "program": "Salesforce AE Fellowship (SF Hybrid) & HOH Salesforce Track",
+      "host": "Salesforce, Inc. & HOH Salesforce Fellowship",
+      "city": "Remote from Seaside, CA (or SF Hybrid)",
+      "dist": 0,
+      "mode": "Remote-Eligible",
+      "tracks": [
+        "Business & Finance",
+        "Software & IT"
+      ],
+      "roles": "Enterprise Tech Sales (AE), Salesforce Admin/Dev, Platform App Builder, Business Analyst",
+      "minDays": 61,
+      "maxDays": 90,
+      "durationNotes": "61–90d (SF Hybrid) / 12 wks (HOH Remote)",
+      "dib": "No",
+      "prereqs": "AE Fellowship open to all MOCs (no prior tech/sales req); HOH uses Trailhead certs",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Strong SaaS entry point (MOU exp. Mar 2028) fitting 90-day rank caps; HOH track matches Seaside members remotely with Salesforce ecosystem employers.",
+      "url": "https://trailhead.salesforce.com/salesforce-military",
+      "poc": "Via Salesforce Military / HOH"
+    },
+    {
+      "id": 49,
+      "program": "SkillBridge & DOL Apprenticeship (Cyber / AI / SW / ServiceNow)",
+      "host": "Creating Coding Careers (CCC)",
+      "city": "Remote from Seaside, CA",
+      "dist": 0,
+      "mode": "Remote-Eligible",
+      "tracks": [
+        "Cybersecurity",
+        "Software & IT"
+      ],
+      "roles": "Cybersecurity Support Tech (SOC), AI/Prompt Eng, Full-Stack SW Eng, ServiceNow/MS",
+      "minDays": 91,
+      "maxDays": 150,
+      "durationNotes": "Cyber/AI: 91–120d; SW Eng: 121–150d",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "No coding degree required (pre-apprenticeship assessment); zero tuition / no GI Bill",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "California nonprofit DOL Apprenticeship intermediary (DIB=True on Cyber/SW; MOU exp. May 2027) and top verified SkillBridge bridge into ServiceNow & MS roles.",
+      "url": "https://go.cccareers.org/skillbridge",
+      "poc": "Via CCC SkillBridge Portal"
+    },
+    {
+      "id": 50,
+      "program": "AI + Fullstack Engineering Immersive (SkillBridge)",
+      "host": "Code Platoon",
+      "city": "Remote from Seaside, CA",
+      "dist": 0,
+      "mode": "Remote-Eligible",
+      "tracks": [
+        "Software & IT"
+      ],
+      "roles": "AI + Fullstack Software Engineering (Python, JavaScript, React, Cloud/DevOps)",
+      "minDays": 105,
+      "maxDays": 120,
+      "durationNotes": "15-wk (~105d) live cohort; fits 120d cap",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "Requires GI Bill, VR&E, or Code Platoon scholarship for tuition; command approval (120d)",
+      "conversion": "Cert / Licensing Track",
+      "notes": "High-rigor live remote engineering cohort (DIB=True in API; MOU exp. Jan 2027) feeding Bay Area tech & defense consultancies; verify tuition funding.",
+      "url": "https://www.codeplatoon.org/skillbridge/",
+      "poc": "Via Code Platoon Admissions"
+    },
+    {
+      "id": 51,
+      "program": "SkillBridge PM, Cyber & Ops Facilitation (81 Partner MOUs)",
+      "host": "Vets2PM Partner Network",
+      "city": "Remote from Seaside, CA / Livermore, CA",
+      "dist": 0,
+      "mode": "Remote-Eligible",
+      "tracks": [
+        "Operations & PM",
+        "Cybersecurity",
+        "Business & Finance"
+      ],
+      "roles": "Project Mgmt (APTIM Livermore), Cyber Eng (Inkit Virtual), Business Analyst, BD, Ops",
+      "minDays": 61,
+      "maxDays": 120,
+      "durationNotes": "Typically 91–120d (select 61–90d hosts)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "Varies by host employer MOU; optional PMP/CAPM/Scrum prep funded via COOL/GI Bill",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Facilitates placements across 81 active DoW partner MOUs including Virtual cyber (Inkit) and Livermore PM (APTIM), several flagged DIB=True.",
+      "url": "https://vets2pm.com/skillbridge/",
+      "poc": "jessica@vets2pm.com"
+    },
+    {
+      "id": 52,
+      "program": "RapidAscent CyberSecurity Training Cohort",
+      "host": "RapidAscent, Inc.",
+      "city": "Remote from Seaside, CA",
+      "dist": 0,
+      "mode": "Remote-Eligible",
+      "tracks": [
+        "Cybersecurity"
+      ],
+      "roles": "Cybersecurity Analyst, Cybersecurity Engineer, Threat Mitigation, SOC / Defensive Cyber",
+      "minDays": 91,
+      "maxDays": 120,
+      "durationNotes": "91–120d (Virtual instructor-led + labs)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "Command approval; no existing TS/SCI required",
+      "conversion": "Cert / Licensing Track",
+      "notes": "Hands-on virtual defensive cyber lab cohort (DIB=True in API; MOU exp. Apr 2027) fitting 120-day caps without relocating from Seaside.",
+      "url": "https://rapidascent.com/",
+      "poc": "Via rapidascent.com"
+    },
+    {
+      "id": 53,
+      "program": "Boeing SkillBridge Internship Program (CA Online / Bay Area)",
+      "host": "The Boeing Company",
+      "city": "Remote from Seaside, CA (CA Eligible)",
+      "dist": 0,
+      "mode": "Remote-Eligible",
+      "tracks": [
+        "Aviation & Space",
+        "Engineering",
+        "Cybersecurity",
+        "Software & IT",
+        "Operations & PM",
+        "Public Safety & Gov"
+      ],
+      "roles": "Aerospace & Systems Eng, Cyber/IT, Industrial Security, Intel, Planning & Scheduling",
+      "minDays": 60,
+      "maxDays": 180,
+      "durationNotes": "Up to 180d (DB Under Review; CA Online)",
+      "dib": "Likely DIB – Verify",
+      "prereqs": "Must match underlying Boeing requisition; many defense/intel slots require Secret/TS/SCI",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Tier-1 DIB prime explicitly listing CA Online eligibility (DIB=True; MOU exp. May 2027); subsidiary Liquid Robotics in Sunnyvale also holds an active MOU.",
+      "url": "https://boeing.avature.net/skillbridge",
+      "poc": "VeteranRecruiting@exchange.Boeing.Com"
+    },
+    {
+      "id": 54,
+      "program": "Warrior Training Advancement Course (WARTAC – VSR & RVSR)",
+      "host": "U.S. Dept. of Veterans Affairs (VBA)",
+      "city": "Remote from Seaside, CA (Oakland VBA Placement)",
+      "dist": 0,
+      "mode": "Remote-Eligible",
+      "tracks": [
+        "Public Safety & Gov",
+        "Operations & PM"
+      ],
+      "roles": "Veteran Service Rep (VSR, GS-07/10) & Rating VSR (RVSR, GS-09/12)",
+      "minDays": 31,
+      "maxDays": 90,
+      "durationNotes": "VSR: 7 wks (49d); RVSR: 11 wks (77d); FY27 Feb/Apr/Jul",
+      "dib": "No",
+      "prereqs": "VSR: GS-05 exp or BA 3.0+ GPA; RVSR: GS-07 medical/legal claims exp or MA; brief >=90d prior",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "High-conversion federal VRA pipeline (MOU exp. Jan 2030) fitting 60–90d caps cleanly; train remotely from Seaside and target Oakland VBA Regional Office.",
+      "url": "https://discover.va.gov/transition-programs/wartac/",
+      "poc": "WARTAC.VBAVACO@va.gov"
+    },
+    {
+      "id": 55,
+      "program": "DHS CISA SkillBridge (Virtual National Divisions & Region 9)",
+      "host": "DHS — CISA",
+      "city": "Remote from Seaside, CA (or Oakland Region 9)",
+      "dist": 0,
+      "mode": "Remote-Eligible",
+      "tracks": [
+        "Public Safety & Gov",
+        "Cybersecurity",
+        "Business & Finance",
+        "Operations & PM"
+      ],
+      "roles": "Critical Infrastructure & Chemical Security, Federal Contracting (COR), Finance, Ops Planning",
+      "minDays": 120,
+      "maxDays": 180,
+      "durationNotes": "121–150d / 151–180d (Min 120d Virtual)",
+      "dib": "No",
+      "prereqs": "Active Secret clearance required for most tracks; ops/contracting/finance/CIP exp",
+      "conversion": "Exploratory OJT",
+      "notes": "4 active 100% Virtual DHS roles (plus 5 Oakland Region 9 slots; MOU exp. May 2028); confirm w/ command if DHS component qualifies for 180d exception.",
+      "url": "https://www.skillbridge.mil/locations",
+      "poc": "military@cisa.dhs.gov"
+    },
+    {
+      "id": 56,
+      "program": "Military Fellowship Program (Clinical Ops, Health IT, PM)",
+      "host": "UnitedHealth Group (Optum / UHC)",
+      "city": "Remote from Seaside, CA (Nationwide)",
+      "dist": 0,
+      "mode": "Remote-Eligible",
+      "tracks": [
+        "Healthcare",
+        "Software & IT",
+        "Operations & PM",
+        "Business & Finance"
+      ],
+      "roles": "Clinical Operations, Claims Quality/Audits, Healthcare IT, Project Mgmt, Business/Finance",
+      "minDays": 120,
+      "maxDays": 180,
+      "durationNotes": "120–180d remaining (Apply 4–10 mos out)",
+      "dib": "Possible – Verify",
+      "prereqs": "All ranks/branches w/ 120–180d remaining & command approval",
+      "conversion": "Exploratory OJT",
+      "notes": "Top verified remote healthcare fellowship (flagged DIB=True in API via Optum/VA/TRICARE contracts; MOU exp. Jun 2027) while Kaiser/Sutter/HCA have 0 postings.",
+      "url": "https://careers.unitedhealthgroup.com/search-jobs",
+      "poc": "barbara.beltram@uhg.com"
+    },
+    {
+      "id": 57,
+      "program": "JLL Americas SkillBridge Internship (CRE & Facilities)",
+      "host": "Jones Lang LaSalle Americas (JLL)",
+      "city": "Remote from Seaside, CA (Bay Area Footprint)",
+      "dist": 0,
+      "mode": "Remote-Eligible",
+      "tracks": [
+        "Operations & PM",
+        "Skilled Trades",
+        "Business & Finance"
+      ],
+      "roles": "Commercial Real Estate Ops, Building Engineering (HVAC/Elec/Plumbing), EHS, CRE Finance",
+      "minDays": 90,
+      "maxDays": 180,
+      "durationNotes": "Up to 180d (Live req REQ467808)",
+      "dib": "No",
+      "prereqs": "Open to all MOCs; apply via Workday REQ467808 + command approval",
+      "conversion": "Direct-Hire Pipeline",
+      "notes": "Global CRE & critical facilities leader (MOU exp. Nov 2028) with active Workday req; flexible remote/Bay Area placement across ops and building trades.",
+      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/DoD-SkillBridge---JLL_REQ467808?source=APPLICANT_SOURCE-3-746",
+      "poc": "skillbridge@jll.com"
+    }
+  ],
+  "meta": {
+    "syncedAt": "2026-12-06",
+    "opportunityCount": 57,
+    "policyVersion": "Dec 2026",
+    "liveSheetCsvUrl": ""
+  }
+}

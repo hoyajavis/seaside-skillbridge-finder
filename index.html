@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seaside / Monterey DoD SkillBridge Finder</title>
+  <meta name="description" content="Multi-track DoD &amp; DoW SkillBridge opportunity search and 6-branch rank/leave cap calculator anchored to Seaside, CA (Monterey Bay, South Bay &amp; Remote)." />
+  <meta property="og:title" content="Seaside / Monterey DoD SkillBridge Finder" />
+  <meta property="og:description" content="Filter 57 verified DoD SkillBridge programs across 9 clean career tracks with live 6-branch rank-cap, terminal-leave stacking, commute, and DIB 180-day math." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231B365D'/%3E%3Cpath d='M16 5l9 4v6c0 5.5-3.8 10.4-9 12-5.2-1.6-9-6.5-9-12V9l9-4z' fill='none' stroke='%23FFFFFF' stroke-width='2'/%3E%3Ccircle cx='16' cy='15' r='3' fill='%2360A5FA'/%3E%3C/svg%3E" />
+  <script>
+    try {
+      var savedTheme = localStorage.getItem("seaside_skillbridge_theme");
+      if (savedTheme === "dark" || savedTheme === "light") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+      }
+    } catch (_) {}
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+
+    <!-- Header & Branch Cap Calculator -->
+    <header class="surface-card app-header">
+      <div class="header-top">
+        <div class="title-block">
+          <div class="title-row">
+            <h1 class="app-title">Seaside / Monterey DoD SkillBridge Finder</h1>
+            <span id="header-match-badge" class="badge badge-pill badge-primary">57 of 57 shown</span>
+          </div>
+          <p class="app-subtitle">
+            Multi-track search &amp; 6-branch rank-cap eligibility calculator anchored to Seaside, CA (Monterey Bay, South Bay &amp; Remote).
+          </p>
+        </div>
+
+        <div class="header-actions">
+          <button id="btn-theme-toggle" type="button" class="btn btn-icon" aria-label="Toggle color theme" title="Toggle Light / Dark theme">
+            Theme
+          </button>
+
+          <button id="btn-shortlist-toggle" type="button" class="btn">
+            <span aria-hidden="true">&#9733;</span>
+            <span>Shortlist (<span id="shortlist-count">0</span>)</span>
+          </button>
+
+          <button id="btn-copy-link" type="button" class="btn">
+            Copy Filter Link
+          </button>
+
+          <button id="btn-export-csv" type="button" class="btn btn-primary">
+            Export CSV
+          </button>
+
+          <div class="dropdown-wrap">
+            <button id="btn-workspace-menu" type="button" aria-expanded="false" class="btn">
+              Drive Toolkit &#9662;
+            </button>
+            <div id="workspace-menu" class="hidden surface-card dropdown-menu">
+              <a href="https://docs.google.com/spreadsheets/d/1RKXXCJvqCRcqvkcCJQ8Gv1U9yby9Co-EgJvlLFmd4us/edit" target="_blank" rel="noopener noreferrer" class="dropdown-item">
+                Master Sheet (Make Personal Copy) &#8599;
+              </a>
+              <a href="https://docs.google.com/document/d/1WgqztNIK9CV7zyaY25duAck1tTXgpJ7-IYBjOsVT_Sg/edit" target="_blank" rel="noopener noreferrer" class="dropdown-item">
+                Service Member User Guide &#8599;
+              </a>
+              <a href="https://docs.google.com/document/d/1SUI_IBEXS2nfdM4o3BXvIZIBpAyqrCA0G9UGYRYDZZg/edit" target="_blank" rel="noopener noreferrer" class="dropdown-item">
+                Business Rules &amp; 2026 Policy Playbook &#8599;
+              </a>
+              <a href="https://docs.google.com/document/d/161XHA8bGP7feZb31jUwHcTHqhWuMCbKoUHnarZKjJnE/edit" target="_blank" rel="noopener noreferrer" class="dropdown-item">
+                Project Overview &amp; Roadmap &#8599;
+              </a>
+              <a href="https://drive.google.com/drive/folders/1iOq35Dbi9dS9o41QjECFZh7Z1z_0wA7P" target="_blank" rel="noopener noreferrer" class="dropdown-item dropdown-item-footer">
+                Open Shared Google Drive Folder &#8599;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Profile / Cap Calculator Strip -->
+      <section aria-label="Military Cap Calculator" class="profile-section">
+        <div class="mobile-profile-toggle-wrap">
+          <button id="btn-mobile-profile-toggle" type="button" class="mobile-profile-btn">
+            <span id="mobile-profile-label">Military Cap Calculator: All Branches</span>
+            <span id="mobile-profile-chevron">&#9662;</span>
+          </button>
+        </div>
+
+        <div id="profile-panel" class="hidden">
+          <div class="profile-grid">
+            <div>
+              <label for="sel-branch" class="field-label">Service Branch</label>
+              <select id="sel-branch" class="input-ctrl">
+                <option value="">All Branches (No Cap Filter)</option>
+                <option value="Army">Army</option>
+                <option value="Navy">Navy</option>
+                <option value="Marine Corps">Marine Corps</option>
+                <option value="Air Force">Air Force</option>
+                <option value="Space Force">Space Force</option>
+                <option value="Coast Guard">Coast Guard</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="sel-rank" class="field-label">Rank / Paygrade Tier</label>
+              <select id="sel-rank" class="input-ctrl" disabled></select>
+            </div>
+
+            <div>
+              <label for="inp-eas" class="field-label">Target Separation (EAS / ETS)</label>
+              <input id="inp-eas" type="date" class="input-ctrl" />
+            </div>
+
+            <div>
+              <label for="inp-leave" class="field-label">Planned Leave / PTDY (Days)</label>
+              <input id="inp-leave" type="number" min="0" max="180" value="0" class="input-ctrl" />
+            </div>
+          </div>
+
+          <div id="policy-readout" class="hidden policy-readout">
+            <div class="policy-metrics">
+              <div>
+                <div class="metric-label">Standard Cap</div>
+                <div id="readout-max-days" class="metric-value">—</div>
+              </div>
+              <div>
+                <div class="metric-label">Net SkillBridge Days</div>
+                <div id="readout-net-days" class="metric-value">—</div>
+              </div>
+              <div>
+                <div class="metric-label">Approval Authority</div>
+                <div id="readout-approver" class="metric-value-sm">—</div>
+              </div>
+              <div>
+                <div class="metric-label">Earliest Standard Start</div>
+                <div id="readout-start" class="metric-value">—</div>
+              </div>
+              <div>
+                <div class="metric-label">DIB / 180d Window Start</div>
+                <div id="readout-dib-start" class="metric-value metric-link">—</div>
+              </div>
+            </div>
+
+            <div id="readout-leave-alert" class="hidden policy-alert"></div>
+
+            <div class="policy-meta-row">
+              <span id="readout-policy-citation" class="muted-text"></span>
+              <button id="btn-toggle-policy-details" type="button" class="link-btn">
+                Policy &amp; Leave Rule Details &#9662;
+              </button>
+            </div>
+            <div id="readout-policy-details" class="hidden policy-details">
+              <p><strong>Leave Stacking:</strong> <span id="detail-leave-rule"></span></p>
+              <p><strong>DIB / 180-Day Policy:</strong> <span id="detail-dib-rule"></span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="workspace-layout">
+
+      <!-- Mobile Filter Trigger Bar -->
+      <div class="mobile-filter-bar">
+        <button id="btn-open-filters" type="button" class="btn">
+          <span>Filters &amp; Multi-Track Select</span>
+          <span id="mobile-filter-badge" class="badge badge-pill badge-primary hidden">0</span>
+        </button>
+        <div class="muted-text" style="font-size:12px;">
+          Showing <strong id="mobile-result-count">57</strong> of 57
+        </div>
+      </div>
+
+      <!-- Mobile Filter Backdrop -->
+      <div id="filter-backdrop" class="hidden backdrop"></div>
+
+      <!-- Left Faceted Sidebar -->
+      <aside id="filter-sidebar" aria-label="Opportunity Filters" class="hidden surface-card filter-sidebar">
+        <div class="sidebar-mobile-head">
+          <span>Filter Opportunities</span>
+          <button id="btn-close-filters" type="button" class="btn btn-sm">Done</button>
+        </div>
+
+        <!-- Keyword Search -->
+        <div class="facet-group">
+          <div class="facet-head">
+            <label for="search-input" class="facet-title">Keyword Search</label>
+            <span class="muted-text" style="font-size:12px;">Press /</span>
+          </div>
+          <div class="search-wrap">
+            <input id="search-input" type="text" placeholder="Employer, role, cyber, Joby, TS/SCI..." class="input-ctrl search-input" />
+            <button id="btn-clear-search" type="button" aria-label="Clear search" class="hidden search-clear-btn">&#10005;</button>
+          </div>
+        </div>
+
+        <!-- Career Tracks -->
+        <div class="facet-group facet-divider">
+          <div class="facet-head">
+            <span class="facet-title">Career Tracks (9)</span>
+            <div class="segmented" role="group" aria-label="Track matching mode">
+              <button id="btn-mode-or" type="button" class="seg-active">Any</button>
+              <button id="btn-mode-and" type="button">All</button>
+            </div>
+          </div>
+          <div id="facet-tracks" class="chip-wrap"></div>
+          <div>
+            <button id="btn-toggle-track-key" type="button" class="link-btn">? What each track includes</button>
+            <div id="track-key-drawer" class="hidden track-key-drawer"></div>
+          </div>
+        </div>
+
+        <!-- Duration / Cap Fit -->
+        <div class="facet-group facet-divider">
+          <span class="facet-title">Duration &amp; Branch Cap Fit</span>
+          <label class="check-label">
+            <input id="chk-fit-only" type="checkbox" />
+            <span>Only programs fitting my cap (or DIB 180d)</span>
+          </label>
+          <div id="facet-capfit" class="chip-wrap"></div>
+          <p id="capfit-hint" class="muted-text" style="margin:0;font-size:12px;">
+            Select a Service Branch above to filter by personal day cap.
+          </p>
+        </div>
+
+        <!-- Work Mode -->
+        <div class="facet-group facet-divider">
+          <span class="facet-title">Work Mode</span>
+          <div id="facet-mode" class="chip-wrap"></div>
+        </div>
+
+        <!-- Commute Zone -->
+        <div class="facet-group facet-divider">
+          <span class="facet-title">Commute from Seaside, CA</span>
+          <div id="facet-zone" class="chip-wrap"></div>
+        </div>
+
+        <!-- DIB -->
+        <div class="facet-group facet-divider">
+          <span class="facet-title">Defense Industrial Base</span>
+          <label class="check-label">
+            <input id="chk-dib-only" type="checkbox" />
+            <span>Likely DIB / Patriot Pipeline Eligible (180d)</span>
+          </label>
+        </div>
+
+        <!-- Conversion Model -->
+        <div class="facet-group facet-divider">
+          <span class="facet-title">Conversion Model</span>
+          <div id="facet-conversion" class="chip-wrap"></div>
+        </div>
+
+        <!-- Sidebar Reset -->
+        <div class="sidebar-footer">
+          <label class="check-label">
+            <input id="chk-shortlist-only" type="checkbox" />
+            <span>&#9733; Shortlist Only</span>
+          </label>
+          <button id="btn-reset-filters" type="button" class="reset-link">Reset All</button>
+        </div>
+      </aside>
+
+      <!-- Main Results Pane -->
+      <main class="results-col">
+        <div class="surface-card results-toolbar">
+          <div style="font-size:13px;" class="muted-text">
+            Showing <strong id="result-count" style="color:var(--fg);">57</strong> of 57 opportunities
+            <span id="profile-summary-inline"></span>
+          </div>
+
+          <div class="toolbar-controls">
+            <label for="sel-sort" class="muted-text" style="font-size:12px;">Sort:</label>
+            <select id="sel-sort" class="input-ctrl sort-select">
+              <option value="best">Best Fit &amp; Closest</option>
+              <option value="nearest">Nearest First (Remote / Local)</option>
+              <option value="shortest">Shortest Min Days</option>
+              <option value="host">Host A–Z</option>
+              <option value="tracks">Most Tracks Offered</option>
+            </select>
+
+            <div class="segmented" role="group" aria-label="View mode">
+              <button id="btn-view-cards" type="button" class="seg-active">Cards</button>
+              <button id="btn-view-table" type="button">Table</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="active-chips-bar" class="hidden active-chips-bar"></div>
+
+        <div id="empty-state" class="hidden surface-card empty-state">
+          <h2>No opportunities match all selected filters</h2>
+          <p id="empty-state-reason">
+            Try switching Career Tracks from "All" to "Any", expanding your Commute Zone to include Remote, or turning off strict cap filtering.
+          </p>
+          <button id="btn-empty-reset" type="button" class="btn btn-primary">Reset All Filters</button>
+        </div>
+
+        <div id="results-cards" class="cards-grid"></div>
+
+        <div id="results-table-wrap" class="hidden surface-card table-wrap">
+          <div class="table-scroll">
+            <table class="results-table">
+              <thead>
+                <tr>
+                  <th>&#9733;</th>
+                  <th>Employer &amp; Program</th>
+                  <th>Location</th>
+                  <th>Mode</th>
+                  <th>Career Tracks</th>
+                  <th>Days</th>
+                  <th>Cap Fit / DIB</th>
+                  <th style="text-align:right;">Action</th>
+                </tr>
+              </thead>
+              <tbody id="results-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <footer class="app-footer">
+      <span id="footer-sync-meta">Seaside / Monterey DoD SkillBridge Toolkit • 57 verified programs • Dec 2026 branch policies</span>
+      <span>Verify active MOU status, DIB designation &amp; command approval on skillbridge.mil before routing orders.</span>
+    </footer>
+  </div>
+
+  <!-- Slide-Over Detail Drawer -->
+  <div id="detail-modal" class="hidden detail-modal">
+    <div id="detail-backdrop" class="backdrop"></div>
+    <div role="dialog" aria-modal="true" aria-labelledby="detail-program" class="detail-panel">
+      <div class="detail-header">
+        <div style="min-width:0;">
+          <div id="detail-host" class="detail-host"></div>
+          <h2 id="detail-program" class="detail-title"></h2>
+          <div id="detail-location-row" class="card-meta-row muted-text"></div>
+        </div>
+        <button id="btn-close-detail" type="button" aria-label="Close details" class="btn btn-sm">
+          Close &#10005;
+        </button>
+      </div>
+
+      <div id="detail-cap-banner" class="policy-alert"></div>
+
+      <div>
+        <div class="facet-title" style="margin-bottom:6px;">Career Tracks Offered</div>
+        <div id="detail-tracks" class="chip-wrap"></div>
+      </div>
+
+      <div class="detail-box">
+        <div class="field-label" style="margin:0;">Specific Roles &amp; Specialties</div>
+        <p id="detail-roles"></p>
+      </div>
+
+      <div class="detail-two-col">
+        <div class="detail-box">
+          <div class="field-label" style="margin:0;">Duration &amp; Cohort Timing</div>
+          <p id="detail-duration"></p>
+        </div>
+        <div class="detail-box">
+          <div class="field-label" style="margin:0;">DIB &amp; Conversion Model</div>
+          <p id="detail-dib-conv"></p>
+        </div>
+      </div>
+
+      <div class="detail-box">
+        <div class="field-label" style="margin:0;">Hard Prerequisites &amp; Clearance</div>
+        <p id="detail-prereqs"></p>
+      </div>
+
+      <div class="detail-box">
+        <div class="field-label" style="margin:0;">Strategic Transition Notes</div>
+        <p id="detail-notes"></p>
+      </div>
+
+      <div class="detail-box detail-poc-row">
+        <div style="min-width:0;">
+          <div class="field-label" style="margin:0;">Employer POC</div>
+          <p id="detail-poc" class="detail-poc-text"></p>
+        </div>
+        <button id="btn-copy-poc" type="button" class="btn btn-sm">Copy POC</button>
+      </div>
+
+      <div class="detail-actions">
+        <a id="detail-apply-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Apply / Official Info &#8599;
+        </a>
+        <button id="btn-detail-star" type="button" class="btn"></button>
+        <button id="btn-copy-outreach" type="button" class="btn">Copy Recruiter Outreach Email</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" role="status" aria-live="polite" class="hidden surface-card toast"></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
