@@ -924,6 +924,7 @@ button {
   gap: 12px;
   padding-bottom: 12px;
   border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
 }
 
 .detail-host {
@@ -988,10 +989,11 @@ button {
 
 .guide-tabs {
   display: flex;
+  flex-wrap: wrap;
   gap: 6px;
   border-bottom: 1px solid var(--border);
   padding-bottom: 10px;
-  overflow-x: auto;
+  flex-shrink: 0;
 }
 
 .guide-tab-btn {
@@ -1021,6 +1023,7 @@ button {
   display: flex;
   flex-direction: column;
   gap: 14px;
+  flex-shrink: 0;
 }
 
 .guide-section-title {
