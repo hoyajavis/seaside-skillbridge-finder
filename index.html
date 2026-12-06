@@ -36,8 +36,12 @@
         </div>
 
         <div class="header-actions">
-          <button id="btn-theme-toggle" type="button" class="btn btn-icon" aria-label="Toggle color theme" title="Toggle Light / Dark theme">
-            Theme
+          <button id="btn-open-guide" type="button" class="btn btn-primary">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+            </svg>
+            <span>Start Here &middot; Guide</span>
           </button>
 
           <button id="btn-shortlist-toggle" type="button" class="btn">
@@ -45,36 +49,17 @@
             <span>Shortlist (<span id="shortlist-count">0</span>)</span>
           </button>
 
-          <button id="btn-copy-link" type="button" class="btn">
-            Copy Filter Link
-          </button>
-
-          <button id="btn-export-csv" type="button" class="btn btn-primary">
+          <button id="btn-export-csv" type="button" class="btn">
             Export CSV
           </button>
 
-          <div class="dropdown-wrap">
-            <button id="btn-workspace-menu" type="button" aria-expanded="false" class="btn">
-              Drive Toolkit &#9662;
-            </button>
-            <div id="workspace-menu" class="hidden surface-card dropdown-menu">
-              <a href="https://docs.google.com/spreadsheets/d/1RKXXCJvqCRcqvkcCJQ8Gv1U9yby9Co-EgJvlLFmd4us/edit" target="_blank" rel="noopener noreferrer" class="dropdown-item">
-                Master Sheet (Make Personal Copy) &#8599;
-              </a>
-              <a href="https://docs.google.com/document/d/1WgqztNIK9CV7zyaY25duAck1tTXgpJ7-IYBjOsVT_Sg/edit" target="_blank" rel="noopener noreferrer" class="dropdown-item">
-                Service Member User Guide &#8599;
-              </a>
-              <a href="https://docs.google.com/document/d/1SUI_IBEXS2nfdM4o3BXvIZIBpAyqrCA0G9UGYRYDZZg/edit" target="_blank" rel="noopener noreferrer" class="dropdown-item">
-                Business Rules &amp; 2026 Policy Playbook &#8599;
-              </a>
-              <a href="https://docs.google.com/document/d/161XHA8bGP7feZb31jUwHcTHqhWuMCbKoUHnarZKjJnE/edit" target="_blank" rel="noopener noreferrer" class="dropdown-item">
-                Project Overview &amp; Roadmap &#8599;
-              </a>
-              <a href="https://drive.google.com/drive/folders/1iOq35Dbi9dS9o41QjECFZh7Z1z_0wA7P" target="_blank" rel="noopener noreferrer" class="dropdown-item dropdown-item-footer">
-                Open Shared Google Drive Folder &#8599;
-              </a>
-            </div>
-          </div>
+          <button id="btn-copy-link" type="button" class="btn">
+            Copy Link
+          </button>
+
+          <button id="btn-theme-toggle" type="button" class="btn btn-icon" aria-label="Toggle color theme" title="Toggle Light / Dark theme">
+            Theme
+          </button>
         </div>
       </div>
 
@@ -388,6 +373,166 @@
         </a>
         <button id="btn-detail-star" type="button" class="btn"></button>
         <button id="btn-copy-outreach" type="button" class="btn">Copy Recruiter Outreach Email</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over User Guide Drawer -->
+  <div id="guide-modal" class="hidden detail-modal">
+    <div id="guide-backdrop" class="backdrop"></div>
+    <div role="dialog" aria-modal="true" aria-labelledby="guide-title" class="detail-panel guide-panel">
+      <div class="detail-header">
+        <div style="min-width:0;">
+          <div class="detail-host">New Here? Start With This 2-Minute Guide</div>
+          <h2 id="guide-title" class="detail-title">Seaside / Monterey SkillBridge User Guide</h2>
+        </div>
+        <button id="btn-close-guide" type="button" aria-label="Close user guide" class="btn btn-sm">
+          Close &#10005;
+        </button>
+      </div>
+
+      <div class="guide-tabs" role="tablist" aria-label="User Guide Sections">
+        <button type="button" role="tab" aria-selected="true" data-guide-tab="quickstart" class="guide-tab-btn guide-tab-active">
+          Quick Start
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-guide-tab="prep" class="guide-tab-btn">
+          Monterey Prep &amp; Packet
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-guide-tab="faq" class="guide-tab-btn">
+          FAQ &amp; Drive Toolkit
+        </button>
+      </div>
+
+      <!-- Tab 1: Quick Start -->
+      <div data-guide-panel="quickstart" class="guide-tab-panel">
+        <p class="muted-text" style="margin:0;font-size:13px;">
+          Go from opening this page to a branch-compliant shortlist in four steps—without fighting <code>skillbridge.mil</code>'s 30+ categories:
+        </p>
+
+        <ol class="guide-steps">
+          <li class="guide-step-row">
+            <span class="step-num">1</span>
+            <div class="guide-step-text">
+              <strong>Set Your Branch, Rank &amp; Leave First:</strong> Pick your Service Branch, Rank Tier, EAS/ETS date, and planned terminal leave/PTDY in the Calculator Bar at the top to see your exact net days, approval authority, and earliest legal start date.
+            </div>
+          </li>
+          <li class="guide-step-row">
+            <span class="step-num">2</span>
+            <div class="guide-step-text">
+              <strong>Filter Multiple Career Tracks &amp; Commute:</strong> Toggle 1+ of the 9 Career Tracks (using <em>Any</em> or <em>All</em>), Work Mode, and Commute Zone from Seaside to narrow 57 programs down to <strong>15–25 targets</strong>, then pick <strong>3–5 Tier 1</strong> and <strong>3–5 Tier 2</strong> hosts.
+            </div>
+          </li>
+          <li class="guide-step-row">
+            <span class="step-num">3</span>
+            <div class="guide-step-text">
+              <strong>Pre-Screen Recruiters Early:</strong> Click <em>Details</em> on any card and use <em>Copy Recruiter Outreach Email</em> to ask about seat timing, 60/90-day training-plan tailoring, DIB CAGE letters, and full-time conversion.
+            </div>
+          </li>
+          <li class="guide-step-row">
+            <span class="step-num">4</span>
+            <div class="guide-step-text">
+              <strong>Save &amp; Export Your Shortlist:</strong> Star (&#9733;) your top targets and click <em>Export CSV</em> to import them into a personal spreadsheet copy for tracking interviews, dates, and command routing.
+            </div>
+          </li>
+        </ol>
+
+        <div class="policy-alert badge-warning">
+          <strong>Watch Two Key 2026 Policy Traps:</strong>
+          <ul class="guide-list" style="margin-top:6px;">
+            <li><strong>Navy &amp; Marine Corps Inclusive Leave Math:</strong> Planned terminal leave and PTDY/PTAD subtract directly from your 90- or 120-day cap, and SkillBridge must precede leave (e.g., USMC E-6 with 90d cap &minus; 30d terminal leave = 60 net SkillBridge days).</li>
+            <li><strong>DIB / Project Patriot Pipeline (Jun 3, 2026):</strong> Qualifying Defense Industrial Base hosts (and Navy CBP/ICE) may support up to 180 days regardless of standard rank caps—always request a written CAGE/DIB letter before routing.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Tab 2: Monterey Prep & Packet -->
+      <div data-guide-panel="prep" class="hidden guide-tab-panel">
+        <div>
+          <h3 class="guide-section-title">Mandatory Monterey Bay Pre-Application Steps (T&ndash;12 to T&ndash;9)</h3>
+          <p class="muted-text" style="margin:0 0 8px;font-size:12px;">
+            Complete TAP Initial Counseling, Capstone (DD Form 2648), and your branch's mandatory SkillBridge briefing before routing applications:
+          </p>
+          <ul class="guide-list">
+            <li><strong>Army / Joint (Presidio of Monterey):</strong> PoM ACS / SFL-TAP, 4260 Gigling Rd, Seaside, CA 93955 &bull; <code>(831) 242-7660</code> + Army CSP Virtual Center.</li>
+            <li><strong>Navy:</strong> Naval Support Activity Monterey (NSAM) Fleet &amp; Family Support Center (FFSC).</li>
+            <li><strong>Coast Guard:</strong> Coast Guard Station Monterey / Work-Life Office.</li>
+            <li><strong>Air Force &amp; Space Force:</strong> Servicing Education &amp; Training Office via AFVEC.</li>
+          </ul>
+        </div>
+
+        <div class="detail-box">
+          <div class="guide-section-title">4-Item Command Approval Packet Checklist</div>
+          <ul class="guide-list">
+            <li><strong>Official Acceptance Letter:</strong> On host letterhead confirming an active DoD/DoW MOU, location, supervisor, and dates inside your net days.</li>
+            <li><strong>Signed Training Plan:</strong> Week-by-week syllabus matching your exact dates (no employer wages while on active duty).</li>
+            <li><strong>TAP &amp; Eligibility Proof:</strong> Completed TAP/brief documentation, favorable evals, and unit endorsement (verify no-gapped-billet rules).</li>
+            <li><strong>Leave / Waiver Docs:</strong> Sequenced PTDY/PTAD/Admin Absence &amp; terminal leave dates, plus DIB letter or ETP memo if exceeding rank cap.</li>
+          </ul>
+        </div>
+
+        <div class="detail-box">
+          <div class="guide-section-title">Submission Portals, Lead Time &amp; VA BDD</div>
+          <ul class="guide-list">
+            <li><strong>Portals:</strong> Army (<code>IPPS-A + CSP Virtual Center</code>) &bull; Navy (<code>MyNavy Education</code>) &bull; USMC (<code>NCMIS</code>) &bull; AF/SF (<code>AFVEC</code>) &bull; USCG (<code>Direct Access</code>).</li>
+            <li><strong>Routing Lead Time:</strong> Submit <strong>45–60+ days</strong> before start date—and budget <strong>75–90 days</strong> for O-6, General Officer, or OPNAV N13 sign-off.</li>
+            <li><strong>VA BDD Window:</strong> File VA Benefits Delivery at Discharge between <strong>T&ndash;180 and T&ndash;90 days</strong> before EAS/DOS.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Tab 3: FAQ & Drive Toolkit -->
+      <div data-guide-panel="faq" class="hidden guide-tab-panel">
+        <div class="guide-faq">
+          <div class="guide-faq-item">
+            <strong>My commander approved fewer days than my branch rank cap. What now?</strong>
+            Commanders hold discretion for mission readiness. Filter by <em>Shortest Min Days</em> or ask your Tier 1 employer if they will sign a shorter 60- or 90-day tailored training plan.
+          </div>
+          <div class="guide-faq-item">
+            <strong>An employer lists 180 days on skillbridge.mil, but I'm capped at 60 or 90.</strong>
+            Programs tagged <em>Fits (Tailor Length)</em> have minimums at or below your cap and often customize dates. Programs flagged <em>Check DIB 180d</em> may qualify for a 180-day waiver if the host provides CAGE/DIB documentation.
+          </div>
+          <div class="guide-faq-item">
+            <strong>Why isn't a major local hospital or Silicon Valley tech company listed?</strong>
+            Many large employers (e.g., NVIDIA, Intel, Applied Materials, PG&amp;E, Montage Health) lack a direct SkillBridge MOU or currently have zero CA slots. Check live status on <code>skillbridge.mil</code> or bridge in through approved intermediaries like <em>Hiring Our Heroes</em>, <em>Vets2PM</em>, or <em>Creating Coding Careers</em>.
+          </div>
+          <div class="guide-faq-item">
+            <strong>What happens if my planned terminal leave balance changes later?</strong>
+            Update the <em>Planned Leave / PTDY (Days)</em> input above to instantly recalculate your net days and card badges—especially critical for Navy and Marine Corps inclusive caps.
+          </div>
+          <div class="guide-faq-item">
+            <strong>Is commuting from Seaside to San Jose or Mountain View realistic?</strong>
+            Highway 156/101 daily commutes (~55–75+ mi each way) trigger &gt;50-mile administrative absence rules in services like the Army. Prioritize <em>Hybrid</em> (2–3 days/wk) or <em>Remote-Eligible</em> options first, or plan temporary South Bay weekday lodging.
+          </div>
+        </div>
+
+        <div>
+          <h3 class="guide-section-title">Google Drive Companion Toolkit</h3>
+          <p class="muted-text" style="margin:0 0 8px;font-size:12px;">
+            Google Drive links open the shared workspace when viewer access is enabled by the workspace owner:
+          </p>
+          <div class="guide-links-list">
+            <a href="https://docs.google.com/spreadsheets/d/1RKXXCJvqCRcqvkcCJQ8Gv1U9yby9Co-EgJvlLFmd4us/edit" target="_blank" rel="noopener noreferrer" class="guide-link-row">
+              <span>Master Google Sheet (Make Personal Copy) &#8599;</span>
+              <span class="guide-link-meta">Timeline &amp; Tracker</span>
+            </a>
+            <a href="https://docs.google.com/document/d/1WgqztNIK9CV7zyaY25duAck1tTXgpJ7-IYBjOsVT_Sg/edit" target="_blank" rel="noopener noreferrer" class="guide-link-row">
+              <span>Full Service Member User Guide &#8599;</span>
+              <span class="guide-link-meta">Google Doc</span>
+            </a>
+            <a href="https://docs.google.com/document/d/1SUI_IBEXS2nfdM4o3BXvIZIBpAyqrCA0G9UGYRYDZZg/edit" target="_blank" rel="noopener noreferrer" class="guide-link-row">
+              <span>Business Rules &amp; 2026 Policy Playbook &#8599;</span>
+              <span class="guide-link-meta">6-Branch Matrix</span>
+            </a>
+            <a href="https://docs.google.com/document/d/161XHA8bGP7feZb31jUwHcTHqhWuMCbKoUHnarZKjJnE/edit" target="_blank" rel="noopener noreferrer" class="guide-link-row">
+              <span>Project Overview &amp; Roadmap &#8599;</span>
+              <span class="guide-link-meta">Architecture &amp; Audit</span>
+            </a>
+            <a href="https://drive.google.com/drive/folders/1iOq35Dbi9dS9o41QjECFZh7Z1z_0wA7P" target="_blank" rel="noopener noreferrer" class="guide-link-row">
+              <span>Shared Google Drive Folder &#8599;</span>
+              <span class="guide-link-meta">All Workspace Files</span>
+            </a>
+          </div>
+        </div>
       </div>
     </div>
   </div>

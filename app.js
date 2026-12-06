@@ -887,19 +887,25 @@
       document.getElementById("readout-policy-details").classList.toggle("hidden");
     });
 
-    const menuBtn = document.getElementById("btn-workspace-menu");
-    const menuBox = document.getElementById("workspace-menu");
-    menuBtn.addEventListener("click", e => {
-      e.stopPropagation();
-      const willOpen = menuBox.classList.contains("hidden");
-      menuBox.classList.toggle("hidden", !willOpen);
-      menuBtn.setAttribute("aria-expanded", String(willOpen));
-    });
-    document.addEventListener("click", e => {
-      if (!menuBox.contains(e.target) && e.target !== menuBtn) {
-        menuBox.classList.add("hidden");
-        menuBtn.setAttribute("aria-expanded", "false");
-      }
+    const guideModal = document.getElementById("guide-modal");
+    function setGuideOpen(open) {
+      guideModal.classList.toggle("hidden", !open);
+    }
+    function setGuideTab(tabId) {
+      document.querySelectorAll("[data-guide-tab]").forEach(btn => {
+        const active = btn.getAttribute("data-guide-tab") === tabId;
+        btn.classList.toggle("guide-tab-active", active);
+        btn.setAttribute("aria-selected", String(active));
+      });
+      document.querySelectorAll("[data-guide-panel]").forEach(panel => {
+        panel.classList.toggle("hidden", panel.getAttribute("data-guide-panel") !== tabId);
+      });
+    }
+    document.getElementById("btn-open-guide").addEventListener("click", () => setGuideOpen(true));
+    document.getElementById("btn-close-guide").addEventListener("click", () => setGuideOpen(false));
+    document.getElementById("guide-backdrop").addEventListener("click", () => setGuideOpen(false));
+    document.querySelectorAll("[data-guide-tab]").forEach(btn => {
+      btn.addEventListener("click", () => setGuideTab(btn.getAttribute("data-guide-tab")));
     });
 
     const sidebar = document.getElementById("filter-sidebar");
@@ -929,8 +935,8 @@
           state.detailId = null;
           renderDetailModal(renderAll._lastPolicy);
         }
+        setGuideOpen(false);
         setDrawer(false);
-        menuBox.classList.add("hidden");
       }
     });
 
